@@ -7,11 +7,10 @@ Lazylyst was created for review of time series, with a general focus on seismic 
 Lazylyst is intended to promote the community to share plugins, as the capability of Lazylyst is highly dependent on the variety and complexity of the plugins which are created for it.
 
 **Contents**  
-* [Brief overview and framework](#briefOverviewAndFrameworkRef)
+* [Overview and Framework](#overview-and-framework)
 * Required Packages   
 * Hot Variables  
 * Preferences  
 * Actions  
 
-##briefOverviewAndFrameworkRef
-**Brief overview and framework**  
+## Overview and Framework

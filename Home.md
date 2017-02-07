@@ -8,9 +8,14 @@ Lazylyst is intended to promote the community to share plugins, as the capabilit
 
 **Contents**  
 * [Overview and Framework](#overview-and-framework)
-* Required Packages   
+* [Required Packages](#required-packages)
 * Hot Variables  
 * Preferences  
 * Actions  
 
 ## Overview and Framework
+## Required Packages 
+* Python 2.7 
+* PyQt 4.11.4
+* [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
+* Obspy 

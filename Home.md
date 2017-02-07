@@ -18,4 +18,4 @@ Lazylyst is intended to promote the community to share plugins, as the capabilit
 * Python 2.7 
 * PyQt 4.11.4
 * [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
-* Obspy 
+* [Obspy](https://github.com/obspy/obspy)

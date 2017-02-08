@@ -1,6 +1,8 @@
 # Preferences  
 Preferences are variables which interact with the GUI to enhance the visual appeal, update what variables are accepted (ex. pick types), and change how some default actions work. In the majority of cases preferences are set and left as is for a while.
 
+Please reference the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window) page for a description and visual on Lazylyst's main pages widgets.
+
 **Contents**  
 * [Available preferences](#available-preferences)
 * [How to update a preference](#how-to-update-a-preference)
@@ -8,13 +10,13 @@ Preferences are variables which interact with the GUI to enhance the visual appe
 
 ## Available preferences  
 Static coloring preferences are going to be ignored here but can be explored in the configuration dialog.  
-* eveIdGenStyle: Event ID generation style  
+* eveIdGenStyle: Event ID generation style. Upon the creation of a new picks file from the archive event widget 
 * eveSortStyle: Event sorting style.  
 * pickTypesMaxCountPerSta: Maximum number of picks of a given phase type per station.  
 * staPerPage: How many stations are displayed on the current page.  
 * customPen: Custom pen list. Upon double clicking this preference, a new window to edit the custom pens will appear...  
 ![lazylystcustompendialog](https://cloud.githubusercontent.com/assets/25043909/22749289/c64a2a26-edfa-11e6-8f4c-80f981827d9d.png)  
-which provides a list of all the currently defined pens, which includes their:
+which provides a list of all the currently defined pens, this includes their:
   * Tag: The string to be referenced in pen assignments.
   * Color: Color of the item (Double click to edit the color).
   * Width: The width of the pen (used for lines).

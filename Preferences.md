@@ -8,12 +8,18 @@ Preferences are variables which interact with the GUI to enhance the visual appe
 
 ## Available preferences  
 Static coloring preferences are going to be ignored here but can be explored in the configuration dialog.  
-* "customPen" Custom pen list  
-  * aa
 * "eveIdGenStyle" Event ID generation style  
 * "eveSortStyle" Event sorting style  
 * "pickTypesMaxCountPerSta" Maximum number of picks of a given phase type per station  
 * "staPerPage" How many stations are displayed on the current page  
+* "customPen" Custom pen list  
+Upon double clicking this preference, a new window to edit the custom pens will appear.
+![lazylystcustompendialog](https://cloud.githubusercontent.com/assets/25043909/22749289/c64a2a26-edfa-11e6-8f4c-80f981827d9d.png)  
+Which provides a list of all the currently defined pens, which includes their:
+  * Tag
+  * Color
+  * Width
+  * Depth
 
 ## How to update a preference  
 Upon starting Lazylyst, a message in the standard out text display will notify you what key bind is currently being used to initiate the configuration dialog (default is "O"). Press this key. On the left side of the dialog all preferences will be listed.  
@@ -21,4 +27,4 @@ Upon starting Lazylyst, a message in the standard out text display will notify y
 Double click on any of the preferences to change the value. See [Available preferences](#available-preferences) for descriptions of what values are accepted.
 
 ## New preference requests  
-Create an issue with the label "enhancement", and describe what preference you would like. Time permitting, you will at least get a yes/no response.
+Create an issue with the label "enhancement", and describe what preference you would like. Time permitting of course. You will at least get a yes/no response.

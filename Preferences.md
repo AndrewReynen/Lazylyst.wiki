@@ -13,16 +13,17 @@ Static coloring preferences are going to be ignored here but can be explored in 
 * "pickTypesMaxCountPerSta" Maximum number of picks of a given phase type per station  
 * "staPerPage" How many stations are displayed on the current page  
 * "customPen" Custom pen list  
-Upon double clicking this preference, a new window to edit the custom pens will appear.
+Upon double clicking this preference, a new window to edit the custom pens will appear...
 ![lazylystcustompendialog](https://cloud.githubusercontent.com/assets/25043909/22749289/c64a2a26-edfa-11e6-8f4c-80f981827d9d.png)  
-Which provides a list of all the currently defined pens, which includes their:
-  * Tag
-  * Color
-  * Width
-  * Depth
+which provides a list of all the currently defined pens, which includes their:
+  * Tag: The string to be referenced in pen assignments.
+  * Color: Color of the item (Double click to edit the color).
+  * Width: The width of the pen (used for lines).
+  * Depth: The position in/out of the screen the item will be (used for lines and polygons). Positive values push the value out of the screen (towards you).
+New pens can be added using the "insert" button, and last selected pen can be removed using the delete button. The pen tagged default can not be removed.
 
 ## How to update a preference  
-Upon starting Lazylyst, a message in the standard out text display will notify you what key bind is currently being used to initiate the configuration dialog (default is "O"). Press this key. On the left side of the dialog all preferences will be listed.  
+Upon starting Lazylyst, a message in the standard out text display will notify you what key bind is currently being used to initiate the configuration dialog (default is "O"). Press this key. On the left side of the dialog all preferences will be listed. Be aware of the messages sent to the standard out (in the main window) when in any of the dialog windows.  
 ![lazylystconfig_prefhighlight](https://cloud.githubusercontent.com/assets/25043909/22748943/bf6db976-edf9-11e6-90fa-e45aa9fe115f.png)  
 Double click on any of the preferences to change the value. See [Available preferences](#available-preferences) for descriptions of what values are accepted.
 

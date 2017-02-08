@@ -16,7 +16,7 @@ Lazylyst is intended to promote the community to share plugins, as the capabilit
 ## Overview and Framework
 The inspiration for the creation of Lazylyst came from the creation of previous "closed-loop" GUIs, where the inner workings of the scientific processes and formats are far disconnected from the user. Any new addition or change to the functionality and capability of the program would create a fair amount of work for the coder. Often times the person(s) requesting a feature already had some code which worked and wanted a visual aspect, yet did not have the time or expertise to create a GUI. Thus, Lazylyst was formed for the lazy coder (myself), and the lazy analyst (user) - neither of which who wanted to edit/reformat the others code.  
 
-![frameWorkImage](https://drive.google.com/file/d/0BxzswFhtaexISUJVc05veXg5TW8/view?usp=sharing)
+![frameWorkImage](https://cloud.githubusercontent.com/assets/25043909/22743178/6e8e72dc-ede7-11e6-98ab-2919ec994d94.png)
 
 ## Required Packages 
 * Python 2.7 

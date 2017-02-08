@@ -10,4 +10,4 @@ Lazylyst's main window with some data loaded from the SCSN.
 5. Archive span widget  
 6. Archive event widget  
 7. Trace time widget  
-8. Trace data widget  
+8. Trace data widgets  

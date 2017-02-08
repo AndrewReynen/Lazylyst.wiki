@@ -1,7 +1,7 @@
 # Preferences  
 Preferences are variables which interact with the GUI to enhance the visual appeal, update what variables are accepted (ex. pick types), and change how some default actions work. In the majority of cases preferences are set and left as is for a while.
 
-Please reference the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window) page for a description and visual on Lazylyst's main pages widgets.
+Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window) page for a description and visual on Lazylyst's main windows widgets (which are referenced here).
 
 **Contents**  
 * [Available preferences](#available-preferences)
@@ -10,10 +10,10 @@ Please reference the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki
 
 ## Available preferences  
 Static coloring preferences are going to be ignored here but can be explored in the configuration dialog.  
-* eveIdGenStyle: Event ID generation style. Upon the creation of a new picks file from the archive event widget 
-* eveSortStyle: Event sorting style.  
-* pickTypesMaxCountPerSta: Maximum number of picks of a given phase type per station.  
-* staPerPage: How many stations are displayed on the current page.  
+* eveIdGenStyle: Event ID generation style. Upon the creation of a new picks file from the archive event widget, the ID assigned to the new event will either be the maximum ID plus one ("next") or the lowest ID which does not exist ("fill"). 
+* eveSortStyle: Event sorting style. The archive list widget can be ordered based of the pick files time ("time") or by the files ID ("id"). This sorting also affects how the hot variable pickFiles is sorted. 
+* pickTypesMaxCountPerSta: Maximum number of picks of a given phase type per station. Each trace widget allows a maximum number of picks to be placed for each phase type, additionally placed picks beyond the maximum will remove the older (going from top to bottom in the array) picks from the hot variable pickSet. If the pickSet is returned from a plugin and some phases exceed their maximum count, only the newer picks will be displayed. Any string can be used as a phase name. Format for placing limits goes: "PhaseType1:MaxCount1,PhaseType2:MaxCount2,..."  
+* staPerPage: How many stations (trace widgets) are displayed per page.
 * customPen: Custom pen list. Upon double clicking this preference, a new window to edit the custom pens will appear...  
 ![lazylystcustompendialog](https://cloud.githubusercontent.com/assets/25043909/22749289/c64a2a26-edfa-11e6-8f4c-80f981827d9d.png)  
 which provides a list of all the currently defined pens, this includes their:

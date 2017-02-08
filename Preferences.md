@@ -8,18 +8,17 @@ Preferences are variables which interact with the GUI to enhance the visual appe
 
 ## Available preferences  
 Static coloring preferences are going to be ignored here but can be explored in the configuration dialog.  
-* "eveIdGenStyle" Event ID generation style  
-* "eveSortStyle" Event sorting style  
-* "pickTypesMaxCountPerSta" Maximum number of picks of a given phase type per station  
-* "staPerPage" How many stations are displayed on the current page  
-* "customPen" Custom pen list  
-Upon double clicking this preference, a new window to edit the custom pens will appear...
+* eveIdGenStyle: Event ID generation style  
+* eveSortStyle: Event sorting style.  
+* pickTypesMaxCountPerSta: Maximum number of picks of a given phase type per station.  
+* staPerPage: How many stations are displayed on the current page.  
+* customPen: Custom pen list. Upon double clicking this preference, a new window to edit the custom pens will appear...  
 ![lazylystcustompendialog](https://cloud.githubusercontent.com/assets/25043909/22749289/c64a2a26-edfa-11e6-8f4c-80f981827d9d.png)  
 which provides a list of all the currently defined pens, which includes their:
   * Tag: The string to be referenced in pen assignments.
   * Color: Color of the item (Double click to edit the color).
   * Width: The width of the pen (used for lines).
-  * Depth: The position in/out of the screen the item will be (used for lines and polygons). Positive values push the value out of the screen (towards you).
+  * Depth: The position in/out of the screen the item will be (used for lines and polygons). Positive values push the value out of the screen (towards you).  
 New pens can be added using the "insert" button, and last selected pen can be removed using the delete button. The pen tagged default can not be removed.
 
 ## How to update a preference  

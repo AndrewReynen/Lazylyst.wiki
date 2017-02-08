@@ -3,7 +3,9 @@ Preferences are variables which interact with the GUI to enhance the visual appe
 
 **Contents**  
 * [What preferences are available?](#what-preferences-are-available?)
-* How do I update a preference?
-* I would like to see this as a preference...
+* [How do I update a preference?](#how-do-i-update-a-preference?)
+* [I would like to see this as a preference...](#new-preference-requests)
 
 ## What preferences are available?
+## How do I update a preference?
+## New preference requests

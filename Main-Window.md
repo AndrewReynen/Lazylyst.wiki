@@ -11,8 +11,8 @@ Lazylyst's main window with some data loaded from the SCSN.
 **(2) Standard out widget**
   * Sends all text usual sent to the console to this widget. Pay attention to this widget when in any dialog window
 **(3) Strolling widget**  
-**(4) Map widget** 
-**(5) Archive span widget**
+**(4) Map widget**  
+**(5) Archive span widget**  
 **(6) Archive event widget**  
-**(7) Trace time widget** 
-**(8) Trace data widgets** 
+**(7) Trace time widget**  
+**(8) Trace data widgets**  

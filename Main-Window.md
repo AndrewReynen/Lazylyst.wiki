@@ -6,7 +6,7 @@ Lazylyst's main window with some data loaded from the SCSN.
 1. Archive list widget  
   * Contains a list of all picks files (hot variable pickFiles) in the directory given by the hot variable pickDir  
   * This list is trimmed by the bounds defined in the archive span widget  
-  * The list is ordered based off of the preference eveSortStyle  
+  * The list is ordered based off of the preference eveSortStyle
 
 2. Standard out widget
   * Sends all text usual sent to the console to this widget. Pay attention to this widget when in any dialog window

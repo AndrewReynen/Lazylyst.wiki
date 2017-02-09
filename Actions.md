@@ -21,5 +21,6 @@ Some default actions cannot be removed, as they are seen as a vital component in
 ##Adding actions  
 
 ## New action requests
-You would like a new action? Cool! Make one, but be sure to upload it to Lazylysts "Plugins/YourNameOrTag/..."
-Scout through the current actions, and the plugin directory for examples.
+You would like a new action? Cool! Make one. 
+
+But be sure to upload it to Lazylysts "Plugins/YourNameOrTag/..." Scout through the current actions, and the plugin directory for examples.

@@ -7,9 +7,9 @@ Lazylyst's main window with some data loaded from the SCSN.
   * This list is trimmed by the bounds defined in the archive span widget  
   * The list is ordered based off of the preference eveSortStyle
 
-
 **(2) Standard out widget**
   * Sends all text usual sent to the console to this widget. Pay attention to this widget when in any dialog window
+
 **(3) Strolling widget**  
 
 **(4) Map widget**  

@@ -13,7 +13,8 @@ Lazylyst's main window with some data loaded from the SCSN.
   * The list is ordered based off of the preference eveSortStyle
 
 **(2) Standard out widget**
-  * Sends all text usually sent to the console to this widget. Pay attention to this widget when in any dialog window
+  * Sends all text usually sent to the console to this widget
+  * Pay attention to this widget when in any dialog window
 
 **(3) Strolling widget**  
   * Reflects how many timed active actions are currently in use, can click on the drop down to see list

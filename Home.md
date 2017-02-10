@@ -13,6 +13,7 @@ Lazylyst is intended to promote the community to share plugins, as the capabilit
 * [Hot Variables](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables)
 * [Preferences](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences)  
 * [Actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions)
+* [Sources](https://github.com/AndrewReynen/Lazylyst/wiki/Sources)
 
 ## Overview and Framework
 The inspiration for the creation of Lazylyst came from the creation of previous "closed-loop" GUIs, where the inner workings of the scientific processes and formats are far disconnected from the user. Any new addition or change to the functionality and capability of the program would create a fair amount of work for the coder. Often times the person(s) requesting a feature already had some code which worked and wanted a visual aspect, yet did not have the time or expertise to create a GUI. Thus, Lazylyst was formed for the lazy coder (myself), and the lazy analyst (user) - neither of which who wanted to edit/reformat the others code.  
@@ -24,6 +25,9 @@ A simplified version of Lazylysts scheme
 Almost all variables which interact with the GUI are contained as either a [preference](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences) or [hot variable](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables). Preferences are variables such as the color of the background or the number of stations to show at any given time, and are not applicable when considering how the data should be further processed. Hot variables however, such as the raw time series, pick times, or the station locations are values which can affect an analysts choice on whether or not to continue processing the data. As hot variables are required by the user, these are set up to be used as inputs to a plugin (function) or as a return from the plugin to then update the GUI. Hot variables are called "hot" as they are passed between Lazylyst and plugins (hot potatoe reference).  
 
 Great, so we have these variables built into Lazylyst which update specific visuals on the GUI, but a link is required to collect the wanted inputs, send to the function, and finally check and accept the returns. These links are referred to as [Actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions), and can be customized through the GUI. Actions have a trigger (a key-bind, or another action) which then calls the actions function and deals with the specified inputs/checks/returns.  
+
+As each project typically has different trace data, station metadata, and or events - a variable which saves and stores this information was created, called a [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources). 
+Currently trace data is loaded through use of a local mseed directory, and the naming convention within the local archive is heavily restricted for the sake of speed. In the future however, a script to read any format of local mseed archive (using a cache file) may be implemented - however this loading would be slightly slower. Also, depending on future requests, archives which point to FDSN clients may be implemented (again, slower).
 
 ## Required Packages
 * Python 2.7 

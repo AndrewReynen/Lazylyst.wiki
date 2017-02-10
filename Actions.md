@@ -10,6 +10,8 @@
 ## Action basic description  
 Almost all operations done within Lazylyst use actions. An action links a specific trigger, either a key-bind or another action; to a specific function. The action is set to pass a combination of hot variables and or preferences to the function, and then accept the return values from the functions. All returned values must be one of the currently defined hot variables. When a hot variable is returned, it must conform to the expected data type, as well as pass its built in sanity check.  
 
+Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window) page for a description and visual on Lazylyst's main windows widgets (which are referenced here).
+
 ## Types of actions  
 Actions can be either active, or passive.  
 

@@ -4,16 +4,21 @@
   * [Default actions](#default-actions)
   * [Removing actions](#removing-actions)
   * [Adding actions](#adding-actions)
+  * [Editing actions](#editing-actions)
   * [It would be great if this action existed...](#new-action-requests)
 
 ## Action basic description  
 Almost all operations done within Lazylyst use actions. An action links a specific trigger, either a key-bind or another action; to a specific function. The action is set to pass a combination of hot variables and or preferences to the function, and then accept the return values from the functions. All returned values must be one of the currently defined hot variables. When a hot variable is returned, it must conform to the expected data type, as well as pass its built in sanity check.  
 
 ## Types of actions  
-Hot variables are either active, or passive. Active actions require a key bind to be activated, any key press, ex. A, ctrl+A, shift+B, etc. are accepted. Passive actions are triggered by one or many active actions, they can be set to go either before or after the triggering action. As many passive actions could potentially link to the same active action, the order in which they are executed can be set by dragging the action tag up/down in the "Passive Actions Ordering" list of the configuration dialog. 
+Actions can be either active, or passive.  
+
+Active actions require a key bind to be activated, any key press, ex. A, ctrl+A, shift+B, etc. are accepted. These actions have the capability to be set on a timer, such actions when triggered will be added to the strolling widget and will execute using their specified interval (unless the function takes longer than the interval itself to compute). To stop a strolling active action, press the actions key bind again. Strolling actions will also stop if any of the returned hot variables fail to pass their built in check. No two active actions are allowed to have the same trigger (if you want this capability, set one as passive and have it trigger off of other).  
+
+Passive actions are triggered by one or many active actions, they can be set to go either before or after the triggering action. As many passive actions could potentially link to the same active action, the order in which they are executed can be set by dragging the action tag up/down in the "Passive Actions Ordering" list of the configuration dialog. Passive actions can be linked to active actions which have timers.  
 
 ## Default actions  
-For a complete description of all of the default actions, refer to the function [defaultActions](https://github.com/AndrewReynen/Lazylyst/blob/master/Actions.py), or if you prefer, open up each of the actions by double clicking on its tag in the configuration dialog to see its properties. Please note that these are here to mainly give users an impression on how to implement their own actions (and some basic functionality for those who are scared of coding).  
+For a complete description of all of the default actions, refer to the function [defaultActions](https://github.com/AndrewReynen/Lazylyst/blob/master/Actions.py), or if you prefer, open up each of the actions by double clicking on its tag in the configuration dialog to see its properties. Please note that these are here to mainly give users an impression on how to implement their own actions (and some basic functionality for those who are scared of coding).   
 
 Default actions include (and not limited to):  
   * Opening up the configuration and source dialogs
@@ -35,9 +40,23 @@ Default actions include (and not limited to):
 As clicking has different operations depending on which widget is present, all actions with clicking triggers cannot be edited, aside from their tag. 
 
 ##Removing actions  
-Some default actions cannot be removed, as they are seen as a vital component in time series review.   
+To remove an action go to the configuration dialog click once on the desired action and press the delete button. Some default actions cannot be removed, as they are seen as a vital component in time series review.   
 
 ##Adding actions  
+To add an action go to the configuration dialog and hover over either the passive or active list, hit the insert button to open up the action setup dialog.
+
+##Editing actions
+To edit an action go to the configuration dialog and double click on one of the present actions, its properties will appear. An example using the default passive action ToggleTracePen.  
+![lazylystactionsetup](https://cloud.githubusercontent.com/assets/25043909/22832545/6a6a8740-ef7c-11e6-916b-9e0f33949cda.png)  
+Action properties include:
+  * Tag, the user visible name of the action
+  * Name, the name of the function which the action calls
+  * Path, the path of the function relative to Lazylyst (this path must be in a subdirectory of Lazylyst's path)
+  * Optionals, the key-word-arguments to be sent to the function. Currently only integers, floats, and strings are accepted. An example of the optionals would look like:
+    intVariable=30,floatVariable=30.0,stringVariable=dog
+  * Active or Passive, use the radio buttons. Active actions enable the timer, interval, and key-bind trigger options. Passive actions enable the Before Trigger check box, as well as the Passive Triggers lists.
+  * Inputs, the preferences and hot variables to be sent to the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.
+  * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.
 
 ## New action requests
 You would like a new action? Cool! Make one. 

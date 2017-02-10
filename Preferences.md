@@ -1,4 +1,3 @@
-# Preferences  
 Preferences are variables which interact with the GUI to enhance the visual appeal, update what variables are accepted (ex. pick types), and change how some default actions work. In the majority of cases preferences are set and left as is for a while.
 
 Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window) page for a description and visual on Lazylyst's main windows widgets (which are referenced here).

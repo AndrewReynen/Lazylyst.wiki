@@ -13,7 +13,7 @@ Almost all operations done within Lazylyst use actions. An action links a specif
 Hot variables are either active, or passive. Active actions require a key bind to be activated, any key press, ex. A, ctrl+A, shift+B, etc. are accepted. Passive actions are triggered by one or many active actions, they can be set to go either before or after the triggering action. As many passive actions could potentially link to the same active action, the order in which they are executed can be set by dragging the action tag up/down in the "Passive Actions Ordering" list of the configuration dialog. 
 
 ## Default actions  
-For a complete description of all of the default actions, refer to the function [defaultActions](https://github.com/AndrewReynen/Lazylyst/blob/master/Actions.py), or if you prefer open up each of the actions by double clicking on its tag in the configuration dialog to see its properties. Please note that these are here to mainly give users an impression on how to implement their own actions (and some basic functionality for those who are scared of coding).  
+For a complete description of all of the default actions, refer to the function [defaultActions](https://github.com/AndrewReynen/Lazylyst/blob/master/Actions.py), or if you prefer, open up each of the actions by double clicking on its tag in the configuration dialog to see its properties. Please note that these are here to mainly give users an impression on how to implement their own actions (and some basic functionality for those who are scared of coding).  
 
 Default actions include (and not limited to):  
   * Opening up the configuration and source dialogs

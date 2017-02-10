@@ -6,7 +6,7 @@ Lazylyst was created for review of time series, with a focus on seismic event re
 
 Lazylyst is intended to promote the community to share plugins, as the capability of Lazylyst is highly dependent on the variety and complexity of the plugins which are created for it.
 
-I plan on actively maintaining this site up until August of 2018, after which I will judge Lazylyst's usefulness again.
+I plan on actively maintaining this repository up until August of 2018, after which I will judge Lazylyst's usefulness again.
 
 **Contents**  
 * [Overview and Framework](#overview-and-framework)

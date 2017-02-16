@@ -36,6 +36,7 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 * PyQt 4.11.4
 * [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
 * [Obspy](https://github.com/obspy/obspy)  
+* scandir 1.4
 
 ## Installation
 As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to create a custom environment with the required packages. After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.

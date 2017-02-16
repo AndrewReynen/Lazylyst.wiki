@@ -27,8 +27,8 @@ For a complete description on each hot variable, its accepted data type, check, 
  * mapCurEve: Numpy array containing event locations to be plotted in the foreground of the map station widget, column order goes: ID,X,Y,Z,timestamp(s)  
  * mapPrevEve: Numpy array containing event locations to be plotted in the background of the map station widget, column order goes: ID,X,Y,Z,timestamp(s)  
  * archDir: Archive directory path  
- * archFiles: File names contained within the archive directory (in same order as archFileTimes)  
- * archFileTimes: Starting times of all archive files (in same order as archFiles)  
+ * archFiles: Full path names contained within the archive directory (in same order as archFileTimes)  
+ * archFileTimes: Earliest start time and latest end time contained in each of the archive files (in same order as archFiles)  
  * curTraceSta: Station code of the currently hovered over trace data widget  
  * staFile: Station file path  
  * staMeta: Station metadata, numpy array containing stationCode,X,Y,Z  

@@ -6,7 +6,7 @@ To add a source to the saved sources, fill in the directory and file name paths 
 To select a source to use, double click on a Saved Source (or optionally fill in the dialog without saving source) and hit the OK button. Note that if any of the entry lines are blank, or if the directory/file does not exist, updating will be cancelled.
 
 **Archive directory**
-Contains all mseed files in the archive, archive files are currently forced to have the format "*_YYYYMMDD.HHMMSS.ffffff.seed" (.mseed and .miniseed also allowed) which contains all stations data from the given time with a total duration of the preference value archiveFileLen. This was done initially for speed and ease of coding, however future revisions may allow the use of any formatted mseed directory as well as FDSN clients.
+Contains all miniseed files in the archive, archive must have one of the extensions: mseed, miniseed, or seed. It is suggested to have archives which contain all station data for a given time period in the same file, as data can be loaded faster this way. The initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again. Future revisions may allow FDSN clients.
 
 **Picks directory**
 Contains all picks files of the current source. Picks files are in csv format where the columns are: StationCode, PickPhaseType, Timestamp(s).

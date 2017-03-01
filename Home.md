@@ -12,6 +12,8 @@ I plan on actively maintaining this repository up until August of 2018, after wh
 * [Overview and Framework](#overview-and-framework)
 * [Required Packages](#required-packages)
 * [Installation](#installation)
+* [Making a custom environment](#custom-environment)
+* [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window)
 * [Hot Variables](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables)
 * [Preferences](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences)  
 * [Actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions)
@@ -39,4 +41,12 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 * scandir 1.4 (if using Python 2.7)
 
 ## Installation
-As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to [create a custom environment with the required packages](). After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.
+As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to [create a custom environment with the required packages](#custom-environment). After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.
+
+## Custom Environment
+[Anaconda](https://www.continuum.io/downloads) makes it simple to generate a custom environment. See their tutorial on the matter [here](https://docs.continuum.io/ae-notebooks/user/anaconda). The commands which I had used for creating an environment to test in Python 3.5:  
+* conda create -n py35 python=3.5
+* source activate py35
+* conda install --channel https://conda.anaconda.org/conda-forge pyqt
+* conda install --channel https://conda.anaconda.org/conda-forge obspy
+* conda install --channel https://conda.anaconda.org/cbetters pyqtgraph

@@ -1,5 +1,5 @@
 # Welcome to the Lazylyst Wiki  
-(Alpha - Version 0.0.4)  
+(Alpha - Version 0.1.0)  
 
 **Introduction**  
 Lazylyst was created for review of time series, with a focus on seismic event review. It is intended to be extremely flexible with regards to work flow changes, and the addition of new modules or functions. Lazylyst lives in a world of plugins, where the functions are imported through the GUI which take in and return a set of variables ("Hot Variables") which then automatically updates the GUI. 
@@ -32,11 +32,11 @@ As each project typically has different trace data, station metadata, and or eve
 Currently trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again. Depending on future requests, archives which point to FDSN clients may be implemented.
 
 ## Required Packages
-* Python 2.7 
+* Python 2.7 or 3.5 (less testing has been done on Python 3.5)
 * PyQt 4.11.4
 * [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
 * [Obspy](https://github.com/obspy/obspy)  
-* scandir 1.4
+* scandir 1.4 (if using Python 2.7)
 
 ## Installation
-As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to create a custom environment with the required packages. After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.
+As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to [create a custom environment with the required packages](). After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.

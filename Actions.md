@@ -23,21 +23,25 @@ Passive actions are triggered by one or many active actions, they can be set to 
 For a complete description of all of the default actions, refer to the function [defaultActions](https://github.com/AndrewReynen/Lazylyst/blob/master/Actions.py), or if you prefer, open up each of the actions by double clicking on its tag in the configuration dialog to see its properties. Please note that these are here to mainly give users an impression on how to implement their own actions (and some basic functionality for those who are scared of coding).   
 
 Default actions include (and not limited to):  
-  * Opening up the configuration and source dialogs
-  * Closing Lazylyst
-  * Changing the page  
-  * Changing the picking mode between P and S (any arbitrary phase name could be added by user)
-  * Adding (double click) and removing picks on the current page with current picking mode  
-  * Changing the current event  
-  * Adding a new event via the archive event widget (double click)
-  * Automatic (passive) updates of the event location, map station coloring and trace background coloring - this occurs whenever the hot variable pickSet is updated. Note that the passive action requires some (extremely simplistic) velocity model information which relates to the current source (see [getVelDelay](https://github.com/AndrewReynen/Lazylyst/blob/master/Plugins/Locate.py))  
+  * OpenOptions: Open up the configuration dialog   
+  * ChangeSource: Open up the source dialog  
+  * CloseLazylyst: Closing Lazylyst  
+  * PageNext/PagePrev/GoToStaPage: Changing the page  
+  * PickModeP/PickModeS: Changing the picking mode between P and S (any arbitrary phase name could be added by user)
+  * PickAdd: Adding (double click) and removing picks on the current page with current picking mode  
+  * PickDelete: Remove the currently hovered over trace data widgets pick(s) of the current picking type (hot variable pickMode)  
+  * PickSetDelete: Remove all picks within the current pick file
+  * PickFileNext/PickFilePrev/PickFileSetToClick: Changing the current event  
+  * !NotAUserVisibleAction!: Adding a new event via the archive event widget (double click)  
+  * PickFileCurDelete: Deleting the current pick file (hot variable curPickFile) for the pick file list (hot variable pickFiles)  
+  * SimpleLocate: Automatic (passive) updates of the event location, map station coloring and trace background coloring - this occurs whenever the hot variable pickSet is updated. Note that the passive action requires some (extremely simplistic) velocity model information which relates to the current source (see [getVelDelay](https://github.com/AndrewReynen/Lazylyst/blob/master/Plugins/Locate.py))  
   * Sorting by:   
-    * station code  
-    * current pick modes time  
-    * distance to the current event  
-    * time residual (largest values first)  
-    * reverse the current sorting  
-  * Filtering with 1,5,10 Hz high-pass filters using obspy's filter function (note that these optionals sent to the obspy function can be edited through use of the GUI)
+    * StaSortAlph: station code  
+    * StaSortPickTime: current pick modes time  
+    * StaSortDist: distance to the current event  
+    * StaSortResidual: time residual (largest values first)  
+    * StaSortReverse: reverse the current sorting  
+  * FiltHPX: Filtering with 1,5,10 Hz high-pass filters using obspy's filter function (note that these optionals sent to the obspy function can be edited through use of the GUI)
     
 As clicking has different operations depending on which widget is present, all actions with clicking triggers cannot be edited, aside from their tag. 
 

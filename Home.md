@@ -12,7 +12,6 @@ I plan on actively maintaining this repository up until August of 2018, after wh
 * [Overview and Framework](#overview-and-framework)
 * [Required Packages](#required-packages)
 * [Installation](#installation)
-* [Making a custom environment](#custom-environment)
 * [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window)
 * [Hot Variables](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables)
 * [Preferences](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences)  

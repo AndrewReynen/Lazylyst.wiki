@@ -5,6 +5,10 @@ Lazylyst's main window with some data loaded from the SCSN.
   * Panning is done by using the left-click button and dragging
   * Zooming is done by using the right-click button and dragging
 
+**For all docked widgets**  
+  * Able to detach from the main window
+  * Able to hide them using built-in actions (defauls to keybinds F1, F2, and F3)
+
 **(1) Archive list widget**
   * Contains a list of all picks files (hot variable pickFiles) in the directory given by the hot variable pickDir  
   * Double click on a picks file to load the data about (+/- the preferences evePreTime/evePostTime) the pick files time (given in the file name)

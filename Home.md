@@ -1,5 +1,5 @@
 # Welcome to the Lazylyst Wiki  
-(Alpha - Version 0.1.0)  
+(Alpha - Version 0.1.1)  
 Copyright Andrew.M.G.Reynen
 
 **Introduction**  

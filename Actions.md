@@ -25,6 +25,7 @@ For a complete description of all of the default actions, refer to the function 
 Default actions include (and not limited to):  
   * OpenOptions: Open up the configuration dialog   
   * ChangeSource: Open up the source dialog  
+  * ReloadPlugins: Plugins which have had their functions edited after starting Lazylyst are forced to reload (defaults to keybind F5)  
   * CloseLazylyst: Closing Lazylyst  
   * PageNext/PagePrev/GoToStaPage: Changing the page  
   * PickModeP/PickModeS: Changing the picking mode between P and S (any arbitrary phase name could be added by user)
@@ -62,7 +63,7 @@ Action properties include:
     intVariable=30,floatVariable=30.0,stringVariable=dog
   * Active or Passive, use the radio buttons. Active actions enable the timer, interval, and key-bind trigger options. Passive actions enable the Before Trigger check box, as well as the Passive Triggers lists.
   * Inputs, the preferences and hot variables to be sent to the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.
-  * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.
+  * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.  
 
 ## New action requests
 You would like a new action? Cool! Make one. 

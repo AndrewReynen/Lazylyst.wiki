@@ -14,6 +14,7 @@ Lazylyst's main window with some data loaded from the SCSN.
   * Double click on a picks file to load the data about (+/- the preferences evePreTime/evePostTime) the pick files time (given in the file name)
   * This list is trimmed by the bounds defined in the archive span widget  
   * The list is ordered based off of the preference eveSortStyle
+  * While hovering over this list all key presses are directed towards it, meaning you can search for a specific file by typing its name
 
 **(2) Standard out widget**
   * Sends all text usually sent to the console to this widget
@@ -28,6 +29,7 @@ Lazylyst's main window with some data loaded from the SCSN.
   * Stations can be custom colored by updating the hot variable mapStaPenAssign
   * Two sets of events can also be plotted, the "current" (hot variable mapCurEve) and "previous" events (hot variable mapPrevEve); events can be colored by updating the preference defaultColorMapCurEve and defaultColorMapPrevEve
   * Double clicking on a station sets the hotVariable curMapSta to the clicked station, this action can be seen in the configuration dialog (default action name is MapStaDblClicked)
+  * Hovering over a station will display its station code
 
 **(5) Archive span widget**  
   * Displays the data availability of the archive specified by the hot variable archDir

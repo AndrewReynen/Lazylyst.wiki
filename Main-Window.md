@@ -41,6 +41,7 @@ Lazylyst's main window with some data loaded from the SCSN.
   * The "span" or time limits of this widget is displayed by the text at the bottom of the widget
   * Text at the bottom of the widget can be double clicked to set either of the limits
   * The currently displayed event (hot variable curPickFile) is colored differently than all other events in the current span, these colors can be set in the preferences
+  * Double click to add a new empty "picks" file at the selected position
 
 **(7) Trace time widget**  
   * Provides timing information to the below trace data widgets, as well as a title for which picks file is currently being displayed

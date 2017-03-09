@@ -34,12 +34,13 @@ For a complete description on each hot variable, its accepted data type, check, 
  * staMeta: Station metadata, numpy array containing stationCode,X,Y,Z  
  * curMapSta: Last double clicked station on the map sta widget  
  * image: Dictionary containing information of the currently plotted image on the image widget. The dictionary contains the keys:  
-    * data  
-    * t0 and y0  
-    * tDelta and yDelta  
-    * label  
-    * cmapPos  
-    * cmapRGBA  
+    * data (required): 2-dimensional numpy array of all image pixel values (colored based off cmapPos and cmapRGBA)
+    * t0 and tDelta (required): Leftmost side of the image (timestamp in seconds), and image pixel spacing along the time axis 
+    * y0 and yDelta (optional): Bottommost side of the image, and image pixel spacing along the y-axis
+    * label (optional): y-axis label to accompany the image
+    * cmapPos (optional): 1-dimensional numpy array of colormap positions relating to colors in cmapRGBA
+    * cmapRGBA (optional): 2-dimensional numpy array of RGBA values (either 0-255, or 0.0-1.0)
+    Example of cmapPos and cmapRGBA: the values cmapPos=[0.0,5.0], cmapRGBA=[[0,255,0,255],[0,0,255,255]] would indicate that all pixels with value 0 or below would be colored green, 5 or above would be blue, and values between would be colored a mixture of red and blue (linear gradient between positions)
  * mainPath: Directory which contains Lazylst  
 
 ## Skipping an update

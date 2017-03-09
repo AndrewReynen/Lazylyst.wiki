@@ -42,7 +42,8 @@ Default actions include (and not limited to):
     * StaSortDist: distance to the current event  
     * StaSortResidual: time residual (largest values first)  
     * StaSortReverse: reverse the current sorting  
-  * FiltHPX: Filtering with 1,5,10 Hz high-pass filters using obspy's filter function (note that these optionals sent to the obspy function can be edited through use of the GUI)
+  * FiltHPX: Filtering with 1,5,10 Hz high-pass filters using obspy's filter function (note that these optionals sent to the obspy function can be edited through use of the GUI)  
+  * ImageSpectVert: Create a spectrogram of the currently hovered over trace widget (hot variable curTraceSta), the vertical channel is used in this example. See the [Image Plugin](https://github.com/AndrewReynen/Lazylyst/blob/master/Plugins/Image.py)
     
 As clicking has different operations depending on which widget is present, all actions with clicking triggers cannot be edited, aside from their tag. 
 

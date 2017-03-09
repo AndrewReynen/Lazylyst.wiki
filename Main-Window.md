@@ -1,4 +1,4 @@
-![lazylystmainwidgets](https://cloud.githubusercontent.com/assets/25043909/23763126/6f0b0bda-04c6-11e7-812e-cc5a3f210de9.png)
+![lazylystmainwidgets](https://cloud.githubusercontent.com/assets/25043909/23763762/e2435c18-04c8-11e7-9a92-262b087a301c.png)
 Lazylyst's main window with some data loaded from the NX array.
 
 **For all widgets (where applicable)**

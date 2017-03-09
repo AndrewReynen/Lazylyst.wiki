@@ -33,6 +33,13 @@ For a complete description on each hot variable, its accepted data type, check, 
  * staFile: Station file path  
  * staMeta: Station metadata, numpy array containing stationCode,X,Y,Z  
  * curMapSta: Last double clicked station on the map sta widget  
+ * image: Dictionary containing information of the currently plotted image on the image widget. The dictionary contains the keys:  
+    * data  
+    * t0 and y0  
+    * tDelta and yDelta  
+    * label  
+    * cmapPos  
+    * cmapRGBA  
  * mainPath: Directory which contains Lazylst  
 
 ## Skipping an update

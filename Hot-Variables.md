@@ -40,7 +40,7 @@ For a complete description on each hot variable, its accepted data type, check, 
     * label (optional): y-axis label to accompany the image
     * cmapPos (optional): 1-dimensional numpy array of colormap positions relating to colors in cmapRGBA
     * cmapRGBA (optional): 2-dimensional numpy array of RGBA values (either 0-255, or 0.0-1.0)
-    * **Example of cmapPos and cmapRGBA**: the values cmapPos=(0.0,5.0), cmapRGBA=((0,255,0,255),(0,0,255,255)) would indicate that all pixels with value 0 or below would be colored green, 5 or above would be blue, and values between would be colored a mixture of red and blue (linear gradient between positions)
+    * **Example of cmapPos and cmapRGBA**: the values cmapPos=(0.0,5.0), cmapRGBA=((0,255,0,255),(0,0,255,255)) would indicate that all pixels with value 0 or below would be colored green, 5 or above would be blue, and values between would be colored a mixture of green and blue (linear gradient between positions)
  * mainPath: Directory which contains Lazylst  
 
 ## Skipping an update

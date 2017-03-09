@@ -50,7 +50,7 @@ Lazylyst's main window with some data loaded from the NX array.
   * Displays the image data contained in the hot variable "image"
   * This widget can be scaled by selecting and dragging the boundary just beneath it
   * This widget can be hidden using a built-in action (default keybind F4)
-  * In the above image, a spectrogram of the vertical channel of station STN05 is shown
+  * In the above image, a spectrogram of the vertical channel of station STN31 is shown
 
 **(9) Trace data widgets**  
   * Displays all trace data (given by hot variable pltSt, ie. plotting stream) on the current page (hot variable curPage)

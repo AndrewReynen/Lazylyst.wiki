@@ -1,5 +1,5 @@
 # Welcome to the Lazylyst Wiki  
-(Alpha - Version 0.1.1)  
+(Alpha - Version 0.2.0)  
 Copyright Andrew.M.G.Reynen
 
 **Introduction**  
@@ -39,6 +39,7 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 * [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
 * [Obspy](https://github.com/obspy/obspy)  
 * scandir 1.4 (if using Python 2.7)
+* Scipy (used for an example of plotting a spectrogram)
 
 ## Installation
 As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to [create a custom environment with the required packages](#custom-environment). After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.

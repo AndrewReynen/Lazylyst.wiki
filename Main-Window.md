@@ -48,7 +48,7 @@ Lazylyst's main window with some data loaded from the NX array.
 
 **(8) Image widget**  
   * Displays the image data contained in the hot variable "image"
-  * This widget can be scaled by selecting the boundary just beneath it
+  * This widget can be scaled by selecting and dragging the boundary just beneath it
   * This widget can be hidden using a built-in action (default keybind F4)
   * In the above image, a spectrogram of the vertical channel of station STN05 is shown
 

@@ -1,5 +1,5 @@
-![lazylystmainwidgets](https://cloud.githubusercontent.com/assets/25043909/22752673/69affa40-ee07-11e6-8ace-154c1a4d8fee.png)
-Lazylyst's main window with some data loaded from the SCSN.
+![lazylystmainwidgets](https://cloud.githubusercontent.com/assets/25043909/23763126/6f0b0bda-04c6-11e7-812e-cc5a3f210de9.png)
+Lazylyst's main window with some data loaded from the NX array.
 
 **For all widgets (where applicable)**
   * Panning is done by using the left-click button and dragging
@@ -46,7 +46,7 @@ Lazylyst's main window with some data loaded from the SCSN.
 **(7) Trace time widget**  
   * Provides timing information to the below trace data widgets, as well as a title for which picks file is currently being displayed
 
-**(8) Trace data widgets**  
+**(9) Trace data widgets**  
   * Displays all trace data (given by hot variable pltSt "plotting stream") on the current page (hot variable curPage)
   * The default background color can be set in the preferences
   * Custom colors trace backgrounds, as well as the traces themselves can be set using the hot variables traceBgPenAssign and tracePenAssign  

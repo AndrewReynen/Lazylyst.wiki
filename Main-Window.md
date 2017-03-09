@@ -7,7 +7,7 @@ Lazylyst's main window with some data loaded from the NX array.
 
 **For all docked widgets**  
   * Able to detach from the main window
-  * Able to hide them using built-in actions (defauls to keybinds F1, F2, and F3)
+  * Able to hide them using built-in actions (defaults to keybinds F1, F2, and F3)
 
 **(1) Archive list widget**
   * Contains a list of all picks files (hot variable pickFiles) in the directory given by the hot variable pickDir  
@@ -46,8 +46,14 @@ Lazylyst's main window with some data loaded from the NX array.
 **(7) Trace time widget**  
   * Provides timing information to the below trace data widgets, as well as a title for which picks file is currently being displayed
 
+**(8) Image widget**  
+  * Displays the image data contained in the hot variable "image"
+  * This widget can be scaled by selecting the boundary just beneath it
+  * This widget can be hidden using a built-in action (default keybind F4)
+  * In the above image, a spectrogram of the vertical channel of station STN05 is shown
+
 **(9) Trace data widgets**  
-  * Displays all trace data (given by hot variable pltSt "plotting stream") on the current page (hot variable curPage)
+  * Displays all trace data (given by hot variable pltSt, ie. plotting stream) on the current page (hot variable curPage)
   * The default background color can be set in the preferences
   * Custom colors trace backgrounds, as well as the traces themselves can be set using the hot variables traceBgPenAssign and tracePenAssign  
   * The hot variable curTraceSta is set automatically when hovering over a given trace widget

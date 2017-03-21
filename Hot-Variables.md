@@ -14,6 +14,7 @@ For a complete description on each hot variable, its accepted data type, check, 
  * staSort: Station codes present in the stream. Order of staSort defines trace data widget ordering  
  * curPage: Current page index  
  * timeRange: Time limits on the trace time widget  
+ * yTraceRanges: y-limits on the trace data widgets. Numpy array with dimensions (staPerPage,2) where each row contains the lower and upper bounds of the currently plotted trace data widgets
  * sourceTag: Tag given to the current source  
  * pickDir: Pick directory path  
  * pickFiles: File names contained within the pick directory (in same order as pickFileTimes)  

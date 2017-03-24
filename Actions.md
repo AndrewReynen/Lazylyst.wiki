@@ -69,7 +69,7 @@ Action properties include:
   * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.  
 
 ## Sleeping actions  
-In some scenarios, an action will want to be disabled temporarily - to do, put it to sleep and wake it up again when required. Actions can be set to sleep or awoken by right clicking on the action in the configuration dialog, then click on the "Sleep" or "Awake" option in the pop-up. Actions which are currently sleeping will display grey text in the configuration dialog.
+In some scenarios, an action will want to be disabled temporarily. To do so, put it to sleep and wake it up again when required. Actions can be set to sleep or awoken by right clicking on the action in the configuration dialog, then click on the "Sleep" or "Awake" option in the pop-up. Any action which is sleeping will not respond to any of its trigger(s). Actions which are currently sleeping will display grey text in the configuration dialog.
 
 ## New action requests
 You would like a new action? Cool! Make one. 

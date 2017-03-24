@@ -48,13 +48,13 @@ Default actions include (and not limited to):
     
 As clicking has different operations depending on which widget is present, all actions with clicking triggers cannot be edited, aside from their tag. 
 
-##Removing actions  
+## Removing actions  
 To remove an action go to the configuration dialog click once on the desired action and press the delete button. Some default actions cannot be removed, as they are seen as a vital component in time series review.   
 
-##Adding actions  
+## Adding actions  
 To add an action go to the configuration dialog and hover over either the passive or active list, hit the insert button to open up the action setup dialog.
 
-##Editing actions
+## Editing actions
 To edit an action go to the configuration dialog and double click on one of the present actions, its properties will appear. An example using the default passive action ToggleTracePen.  
 ![lazylystactionsetup](https://cloud.githubusercontent.com/assets/25043909/22832545/6a6a8740-ef7c-11e6-916b-9e0f33949cda.png)  
 Action properties include:

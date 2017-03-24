@@ -52,7 +52,7 @@ As clicking has different operations depending on which widget is present, all a
 To remove an action go to the configuration dialog click once on the desired action and press the delete button. Some default actions cannot be removed, as they are seen as a vital component in time series review.   
 
 ## Adding actions  
-To add an action go to the configuration dialog and hover over either the passive or active list, hit the insert button to open up the action setup dialog.
+To add an action go to the configuration dialog and hover over either the passive or active list, hit the insert button to open up the action setup dialog. Actions can also be duplicated from existing actions by right clicking on the action in the configuration dialog, then click on the "Copy" option in the pop-up.
 
 ## Editing actions
 To edit an action go to the configuration dialog and double click on one of the present actions, its properties will appear. An example using the default passive action ToggleTracePen.  

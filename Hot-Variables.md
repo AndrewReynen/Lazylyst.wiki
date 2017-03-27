@@ -31,6 +31,7 @@ For a complete description on each hot variable, its accepted data type, check, 
  * archFiles: Full path names contained within the archive directory (in same order as archFileTimes)  
  * archFileTimes: Earliest start time and latest end time contained in each of the archive files (in same order as archFiles)  
  * curTraceSta: Station code of the currently hovered over trace data widget  
+ * curTracePos: Mouse position [X,Y] of the currently hovered over trace data widget  
  * staFile: Station file path  
  * staMeta: Station metadata, numpy array containing stationCode,X,Y,Z  
  * curMapSta: Last double clicked station on the map sta widget  

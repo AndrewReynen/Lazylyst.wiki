@@ -31,7 +31,7 @@ Default actions include (and not limited to):
   * PageNext/PagePrev/GoToStaPage: Changing the page  
   * PickModeP/PickModeS: Changing the picking mode between P and S (any arbitrary phase name could be added by user)
   * PickAdd: Adding (double click) and removing picks on the current page with current picking mode  
-    * Single-pick addition can also be done using key presses by adding a new action which points to the function "addClickPick" in [$main](https://github.com/AndrewReynen/Lazylyst/blob/master/Lazylyst.py) and applying the optional useHoverPos=True  
+    * Single-pick addition can also be done using key presses by adding a new action which points to the function "addClickPick" in [$main](https://github.com/AndrewReynen/Lazylyst/blob/master/Lazylyst.py)
   * PickDelete: Remove the currently hovered over trace data widgets pick(s) of the current picking type (hot variable pickMode)  
   * PickSetDelete: Remove all picks within the current pick file
   * PickFileNext/PickFilePrev/PickFileSetToClick: Changing the current event  

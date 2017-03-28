@@ -33,7 +33,8 @@ For a complete description on each hot variable, its accepted data type, check, 
  * curTraceSta: Station code of the currently hovered over trace data widget  
  * curTracePos: Mouse position [X,Y] of the currently hovered over trace data widget  
  * staFile: Station file path  
- * staMeta: Station metadata, numpy array containing stationCode,X,Y,Z  
+ * staXml: Station xml object, read from the staFile path
+ * staLoc: Stores projected station locations. Numpy array containing stationCode,X,Y,Z. See preference staProjStyle for list of projections.    
  * curMapSta: Last double clicked station on the map sta widget  
  * image: Dictionary containing information of the currently plotted image on the image widget. The dictionary contains the keys:  
     * data (required): 2-dimensional numpy array of all image pixel values (colored based off cmapPos and cmapRGBA)

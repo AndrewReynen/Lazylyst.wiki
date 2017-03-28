@@ -17,7 +17,7 @@ Static coloring preferences are going to be ignored here but can be explored in 
   * closest: The closest picks to the new pick time are removed  
   * furthest:  The furthest picks to the new pick time are removed  
 * staProjStyle: The projection to be applied to station longitudes and latitudes, projected X and Y values are stored in the hot variable staLoc. "Projected" Z values are in kilometers, positive downwards. Assumes provided xml file uses the WGS84 datum, and the elevation values are in meters asl  
-  * None: Stations locations remain in latitude, longitude. Suggested for large regional and global networks
+  * None: Stations locations remain untouched. Suggested for large regional and global networks
   * UTM: Projects using Universal Transverse Mercator. The UTM zone which contains the central longitude of the provided stations is used. X and Y values are in kilometers. Suggested for studies where the stations all fall within the same UTM zone
   * AEA Conic: Projects using Albers Equal Area (Conic). The central longitude and latitude of the provided stations gives the origin. Fractions 1/6 and 5/6 of the min/max latitude are used the intersection latitudes. Suggested for regional studies where the stations span or cross UTM zones
 * staPerPage: How many stations (trace data widgets) are displayed per page. Integer values only, min=1, max=30.  

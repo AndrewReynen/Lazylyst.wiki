@@ -25,7 +25,7 @@ Lazylyst's main window with some data loaded from the NX array.
   * Note that actions which are strolling cannot be edited
 
 **(4) Map widget**  
-  * Shows all stations in the hot variable staMeta, given by the hot variable staFile
+  * Shows all stations in the hot variable staXml, given by the hot variable staFile
   * Stations can be custom colored by updating the hot variable mapStaPenAssign
   * Two sets of events can also be plotted, the "current" (hot variable mapCurEve) and "previous" events (hot variable mapPrevEve); events can be colored by updating the preference defaultColorMapCurEve and defaultColorMapPrevEve
   * Double clicking on a station sets the hotVariable curMapSta to the clicked station, this action can be seen in the configuration dialog (default action name is MapStaDblClicked)

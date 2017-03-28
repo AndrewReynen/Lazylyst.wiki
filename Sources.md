@@ -1,5 +1,5 @@
 A source contains the location of the local archive directory, picks directory, and station xml file. These folder and file locations can all be updated through use of actions - as they are all hot variables. To change the source open the change source dialog (default key-bind is P).  
-![lazylystsourcedialog](https://cloud.githubusercontent.com/assets/25043909/22833905/81f3969a-ef81-11e6-8398-22a9df61155c.png)  
+![change source_001](https://cloud.githubusercontent.com/assets/25043909/24428616/09ffdfce-13dd-11e7-84c7-1ac0b951739a.png) 
 
 To add a source to the saved sources, fill in the directory and file name paths and hit the Save Source button. To remove a saved source, click on the source in the Saved Sources list and hit delete. To edit a source, double click on the source, update the directory and/or file paths and hit the Save Source button.  
 

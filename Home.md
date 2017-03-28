@@ -39,6 +39,7 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 * [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
 * [Obspy](https://github.com/obspy/obspy)  
 * scandir 1.4 (if using Python 2.7)
+* pyproj (using 1.9.5.1, other versions may work)
 * Scipy (used for an example of plotting a spectrogram)
 
 ## Installation

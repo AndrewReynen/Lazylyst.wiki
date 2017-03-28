@@ -34,7 +34,7 @@ New pens can be added using the "insert" button, and last selected pen can be re
 
 ## How to update a preference  
 Upon starting Lazylyst, a message in the standard out text display will notify you what key bind is currently being used to initiate the configuration dialog (default is "O"). Press this key. On the left side of the dialog all preferences will be listed. Be aware of the messages sent to the standard out (in the main window) when in any of the dialog windows.  
-![lazylystconfig_prefhighlight](https://cloud.githubusercontent.com/assets/25043909/22748943/bf6db976-edf9-11e6-90fa-e45aa9fe115f.png)  
+![lazylystconfig_prefhighlight](https://cloud.githubusercontent.com/assets/25043909/24428910/f4871990-13dd-11e7-9a65-33799c777219.png) 
 Double click on any of the preferences to change the value. See [Available preferences](#available-preferences) for descriptions of what values are accepted.
 
 ## New preference requests  

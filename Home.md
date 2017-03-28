@@ -24,7 +24,7 @@ The inspiration for the creation of Lazylyst came from the creation of previous 
 
 A simplified version of Lazylysts scheme  
 
-[Lazylyst Overview (1).pdf](https://github.com/AndrewReynen/Lazylyst/files/877146/Lazylyst.Overview.1.pdf)
+![lazylyst overview](https://cloud.githubusercontent.com/assets/25043909/24428912/f638ece6-13dd-11e7-8bca-0f3583614c41.png)
 
 Almost all variables which interact with the GUI are contained as either a [preference](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences) or [hot variable](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables). Preferences are variables such as the color of the background or the number of stations to show at any given time, and are not applicable when considering how the data should be further processed. Hot variables however, such as the raw time series, pick times, or the station locations are values which can affect an analysts choice on whether or not to continue processing the data. As hot variables are required by the user, these are set up to be used as inputs to a plugin (function) or as a return from the plugin to then update the GUI. Hot variables are called "hot" as they are passed between Lazylyst and plugins (hot potatoe reference).  
 

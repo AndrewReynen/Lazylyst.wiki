@@ -1,4 +1,4 @@
-![lazylystmainwidgets](https://cloud.githubusercontent.com/assets/25043909/23763762/e2435c18-04c8-11e7-9a92-262b087a301c.png)
+![selection_009](https://cloud.githubusercontent.com/assets/25043909/25024941/0e1dcc54-206e-11e7-8a3f-bfc9395b5ae1.png)
 Lazylyst's main window with some data loaded from the NX array.
 
 **For all widgets (where applicable)**
@@ -20,9 +20,11 @@ Lazylyst's main window with some data loaded from the NX array.
   * Sends all text usually sent to the console to this widget
   * Pay attention to this widget when in any dialog window
 
-**(3) Strolling widget**  
-  * Reflects how many timed active actions are currently in use, can click on the drop down to see list
+**(3) Strolling & Scheming widgets**  
+  * Scrolling widget reflects how many timed active actions are currently in use
+  * Scheming widget reflects how many threaded action queues are currently working
   * Note that actions which are strolling cannot be edited
+  * Can click on the drop downs to see lists
 
 **(4) Map widget**  
   * Shows all stations in the hot variable staXml, given by the hot variable staFile

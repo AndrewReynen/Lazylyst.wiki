@@ -58,7 +58,7 @@ To add an action go to the configuration dialog and hover over either the passiv
 
 ## Editing actions
 To edit an action go to the configuration dialog and double click on one of the present actions, its properties will appear. An example using the default passive action ToggleTracePen.  
-![setup action_008](https://cloud.githubusercontent.com/assets/25043909/25024997/6402bd3c-206e-11e7-8ea2-1730e5659216.png)
+![setup action_008](https://cloud.githubusercontent.com/assets/25043909/25024997/6402bd3c-206e-11e7-8ea2-1730e5659216.png)  
 Action properties include:
   * Tag, the user visible name of the action
   * Name, the name of the function which the action calls

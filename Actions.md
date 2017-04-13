@@ -50,10 +50,10 @@ Default actions include (and not limited to):
     
 As clicking has different operations depending on which widget is present, all actions with clicking triggers cannot be edited, aside from their tag. 
 
-## Removing actions  
+## Removing actions
 To remove an action go to the configuration dialog click once on the desired action and press the delete button. Some default actions cannot be removed, as they are seen as a vital component in time series review.   
 
-## Adding actions  
+## Adding actions
 To add an action go to the configuration dialog and hover over either the passive or active list, hit the insert button to open up the action setup dialog. Actions can also be duplicated from existing actions by right clicking on the action in the configuration dialog, then click on the "Copy" option in the pop-up.
 
 ## Editing actions
@@ -69,10 +69,10 @@ Action properties include:
   * Inputs, the preferences and hot variables to be sent to the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.
   * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.  
 
-## Sleeping actions  
+## Sleeping actions
 In some scenarios an action will want to be disabled temporarily. To do so, put it to sleep and wake it up again when required. Actions can be set to sleep or awoken by right clicking on the action in the configuration dialog, then click on the "Sleep" or "Awake" option in the pop-up. Any action which is sleeping will not respond to any of its trigger(s). Actions which are currently sleeping will display grey text in the configuration dialog.  
 
-## Threading actions  
+## Threading actions
 In the case where a function will take a long period of time, active actions can be set to run on separate threads. This frees the user to continue using Lazylyst while waiting on the slow function. Passive actions triggered by threaded active actions will also be run on the separate thread, the ordering of the actions in these cases are maintained. When a threaded action finishes it still has to pause the GUI to update the necessary hot variables. When a thread is working it will be listed in the scheming list widget, threaded actions cannot be called again if they are already in the scheming list.
 
 Although it may be tempting to thread all active actions, it is strongly suggested to only apply this (sparingly) to actions which take a long time. Each computer has its limitations for how many threads it can maintain. Threading will not assist with the processing speed if the CPU is already maxed out.

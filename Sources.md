@@ -1,3 +1,5 @@
+All of the files required the create a sample source are located in the ExampleSource folder in Lazylyst's main directory.
+
 A source contains the location of the local archive directory, picks directory, and station xml file. These folder and file locations can all be updated through use of actions - as they are all hot variables. To change the source open the change source dialog (default key-bind is P).  
 ![change source_001](https://cloud.githubusercontent.com/assets/25043909/24428616/09ffdfce-13dd-11e7-84c7-1ac0b951739a.png) 
 

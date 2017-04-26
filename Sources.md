@@ -1,4 +1,4 @@
-A source contains the location of the local archive directory, picks directory, and station xml file. These folder and file locations can all be updated through use of actions - as they are all hot variables. To change the source open the change source dialog (default key-bind is P).  
+A source contains the location of the local archive directory, picks directory, and station xml file. These folder and file locations can all be updated through use of actions - as they are all [hot variables](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables). To change the source open the change source dialog (default key-bind is P).  
 ![change source_001](https://cloud.githubusercontent.com/assets/25043909/24428616/09ffdfce-13dd-11e7-84c7-1ac0b951739a.png) 
 
 To add a source to the saved sources, fill in the directory and file name paths and hit the Save Source button. To remove a saved source, click on the source in the Saved Sources list and hit delete. To edit a source, double click on the source, update the directory and/or file paths and hit the Save Source button.  
@@ -12,7 +12,7 @@ Contains all miniseed files in the archive, archive must have one of the extensi
 Contains all picks files of the current source. Picks files are in csv format where the columns are: StationCode, PhaseType, Timestamp(s).
 
 **Station xml file**
-A station xml file providing all wanted station metadata to be used, xml contents are held in the hot variable staXml. The projection of the station locations is chosen through use of the preference staProjStyle. The projected X and Y values are plotted on the map widget (and are held by the hot variable staLoc).  
+A station xml file providing all wanted station metadata to be used, xml contents are held in the hot variable staXml. The projection of the station locations is chosen through use of the [preference](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences) staProjStyle. The projected X and Y values are plotted on the map widget (and are held by the hot variable staLoc).  
 
 All of the files required the create a sample source are located in the ExampleSource folder in Lazylyst's main directory.
 

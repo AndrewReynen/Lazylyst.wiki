@@ -1,4 +1,4 @@
-Hot variables are variables which directly affect the analysts choice on whether or not to continue processing. Hot variables are made such that they can be returned by functions (which are linked by [actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions)) for easy (and potentially fast, depends on function) updates of the main windows widgets.
+Hot variables are variables which directly affect the analysts choice on whether or not to continue processing. Hot variables are made such that they can be returned by functions (which are linked by [actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions)) for simple updates of the main windows widgets.
 
 Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window) page for a description and visual on Lazylyst's main windows widgets (which are referenced here).
 
@@ -45,7 +45,7 @@ For a complete description on each hot variable, its accepted data type, check, 
     * cmapRGBA (optional): 2-dimensional numpy array of RGBA values (either 0-255, or 0.0-1.0)
     * **Example of cmapPos and cmapRGBA**: the values cmapPos=(0.0,5.0), cmapRGBA=((0,255,0,255),(0,0,255,255)) would indicate that all pixels with value 0 or below would be colored green, 5 or above would be blue, and values between would be colored a mixture of green and blue (linear gradient between positions)
  * mainPath: Directory which contains Lazylst  
- * customDict: Dictionary containing arbitrary variables. Useful for when passing information between actions when the variables are not captured by Lazylyst
+ * customDict: Dictionary containing arbitrary variables. Useful for when passing information between actions when the variables are not captured by Lazylyst. Does not interact with GUI
 
 ## Skipping an update
 When writing functions, it may be of use to only update a portion of the returned hot variables. In order to do this, replace any number of the hot variables return values with the string "$pass". This will skip any checks or updates, thus saving times if the return value is exactly the same as it was prior to calling the action.

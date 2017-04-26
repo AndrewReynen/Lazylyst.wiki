@@ -29,6 +29,7 @@ Default actions include (and not limited to):
   * ChangeSource: Open up the source dialog  
   * ReloadPlugins: Plugins which have had their functions edited after starting Lazylyst are forced to reload (defaults to keybind F5)  
   * CloseLazylyst: Closing Lazylyst  
+  * OpenLazylyst: Opening Lazylyst, is called after all GUI elements have been set up  
   * PageNext/PagePrev/GoToStaPage: Changing the page  
   * PickModeP/PickModeS: Changing the picking mode between P and S (any arbitrary phase name could be added by user)
   * PickAdd: Adding (double click) and removing picks on the current page with current picking mode  

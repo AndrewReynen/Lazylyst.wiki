@@ -9,7 +9,7 @@ To select a source to use, double click on a Saved Source (or optionally fill in
 Contains all miniseed files in the archive, archive must have one of the extensions: mseed, miniseed, or seed. It is suggested to have archives which contain all station data for a given time period in the same file, as data can be loaded faster this way. The initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again. Future revisions may allow FDSN clients.
 
 **Picks directory**
-Contains all picks files of the current source. Picks files are in csv format where the columns are: StationCode, PickPhaseType, Timestamp(s).
+Contains all picks files of the current source. Picks files are in csv format where the columns are: StationCode, PhaseType, Timestamp(s).
 
 **Station xml file**
 A station xml file providing all wanted station metadata to be used, xml contents are held in the hot variable staXml. The projection of the station locations is chosen through use of the preference staProjStyle. The projected X and Y values are plotted on the map widget (and are held by the hot variable staLoc).  

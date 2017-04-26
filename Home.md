@@ -44,6 +44,8 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 ## Installation
 As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to [create a custom environment with the required packages](#custom-environment). After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.
 
+All of the files required the create a sample [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources) are located in the ExampleSource folder in Lazylyst's main directory.
+
 ## Custom Environment
 [Anaconda](https://www.continuum.io/downloads) makes it simple to generate a custom environment. See their tutorial on the matter [here](https://docs.continuum.io/ae-notebooks/user/anaconda). The commands which I had used for creating an environment to test in Python 3.5:  
 * conda create -n py35 python=3.5

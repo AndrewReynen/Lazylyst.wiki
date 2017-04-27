@@ -7,8 +7,7 @@ Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-
 * [How to update a preference](#how-to-update-a-preference)
 * [I would like to see this as a preference...](#new-preference-requests)
 
-## Available preferences  
-Static coloring preferences are going to be ignored here but can be explored in the configuration dialog.  
+## Available preferences   
 * eveIdGenStyle: Event ID generation style. Upon the creation of a new picks file from the archive event widget, the ID assigned to the new event will either be the maximum ID plus one ("next") or the lowest ID which does not exist ("fill"). 
 * eveSortStyle: Event sorting style. The archive list widget can be ordered based of the pick files time ("time") or by the files ID ("id"). This sorting also affects how the hot variable pickFiles is sorted. 
 * pickTypesMaxCountPerSta: Maximum number of picks of a given phase type per station. Each trace data widget allows a maximum number of picks to be placed for each phase type, additional manually placed picks beyond the maximum will remove the previous picks (see preference remExcessPicksStyle) from the hot variable pickSet. Any string can be used as a phase name. Format for placing limits goes: "PhaseType1:MaxCount1,PhaseType2:MaxCount2,...". Integer values only, min=1, max=999  
@@ -28,8 +27,9 @@ which provides a list of all the currently defined pens, this includes their:
   * Color: Color of the item (Double click to edit the color).
   * Width: The width of the pen (used for lines).
   * Depth: The position in/out of the screen the item will be (used for lines and polygons). Positive values push the value out of the screen (towards you).  
-New pens can be added using the "insert" button, and last selected pen can be removed using the delete button. The pen tagged default can not be removed.  
+New pens can be added using the "insert" button, and last selected pen can be removed using the delete button. The pen tagged default can not be removed. Note that no changes will be made to the GUI until the new window has been closed  
 * pickPen: Pick pen list, uses same interface as the custom pen. These are used only for the pick lines. The Tag value matches the same phase code used in the pick files  
+* basePen: Default widget pen list, uses similar interface as the custom pen. Used to alter the colors of widget backgrounds, archive data availability, etc. 
 * cursorStyle: Cursor icon to use while hovering over the trace and image widgets, either "arrow" or "cross"  
 
 ## How to update a preference  

@@ -27,6 +27,7 @@ which provides a list of all the currently defined pens, this includes their:
   * Color: Color of the item (Double click to edit the color).
   * Width: The width of the pen (used for lines).
   * Depth: The position in/out of the screen the item will be (used for lines and polygons). Positive values push the value out of the screen (towards you).  
+
 New pens can be added using the insert button, and last selected pen can be removed using the delete button. The pen tagged default can not be removed. Note that no changes will be made to the GUI until the new window has been closed  
 * pickPen: Pick pen list, uses same interface as the custom pen. These are used only for the pick lines. The Tag value matches the same phase code used in the pick files  
 * basePen: Default widget pen list, uses similar interface as the custom pen. Used to alter the colors of widget backgrounds, archive data availability, etc. Note that not all parameters are used in all cases (ex. depth value for a background color) 

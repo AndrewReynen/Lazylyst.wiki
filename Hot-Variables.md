@@ -8,7 +8,7 @@ Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-
  * [I would like to see this as a hot variable...](#new-hot-variable-requests)
 
 ## Descriptions of hot variables  
-For a complete description on each hot variable, its accepted data type, check, etc. see [initHotVar](https://github.com/AndrewReynen/Lazylyst/blob/master/HotVariables.py).
+For a complete description on each hot variable, its accepted data type, check, etc. see [initHotVar](https://github.com/AndrewReynen/Lazylyst/blob/master/lazylyst/HotVariables.py).
  * stream: Contains raw trace data from archive for the current pick file  
  * pltSt: Contains trace data which is plotted. Defaults to a copy of stream  
  * staSort: Station codes present in the stream. Order of staSort defines trace data widget ordering  

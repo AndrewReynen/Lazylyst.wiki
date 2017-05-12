@@ -1,5 +1,5 @@
 # Welcome to the Lazylyst Wiki  
-(Alpha - Version 0.4.4)  
+(Alpha - Version 0.4.5)  
 Copyright Andrew.M.G.Reynen
 
 **Introduction**  
@@ -53,3 +53,4 @@ All of the files required the create a sample [source](https://github.com/Andrew
 * conda install --channel https://conda.anaconda.org/conda-forge pyqt
 * conda install --channel https://conda.anaconda.org/conda-forge obspy
 * conda install --channel https://conda.anaconda.org/cbetters pyqtgraph
+* conda install pyproj

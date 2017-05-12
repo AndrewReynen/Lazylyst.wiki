@@ -5,9 +5,9 @@ Lazylyst's main window with some data loaded from the NX array.
   * Panning is done by using the left-click button and dragging
   * Zooming is done by using the right-click button and dragging
 
-**For all docked widgets**  
-  * Able to detach from the main window
-  * Able to hide them (if attached to main window) using built-in actions (defaults to keybinds F1, F2, and F3)
+**All widgets are docked**  
+  * Able to detach docks from the main window
+  * Able to resize, and stack docks
 
 **(1) Archive list widget**
   * Contains a list of all picks files (hot variable pickFiles) in the directory given by the hot variable pickDir  

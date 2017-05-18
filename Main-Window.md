@@ -14,7 +14,8 @@ Lazylyst's main window with some data loaded from the NX array.
   * Double click on a picks file to load the data about (+/- the preferences evePreTime/evePostTime) the pick files time (given in the file name)
   * This list is trimmed by the bounds defined in the archive span widget  
   * The list is ordered based off of the preference eveSortStyle
-  * While hovering over this list all key presses are directed towards it, meaning you can search for a specific file by typing its name
+  * While hovering over this widget all key presses are directed towards it
+  * Search bar at bottom of list
 
 **(2) Standard out widget**
   * Sends all text usually sent to the console to this widget

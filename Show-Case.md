@@ -11,7 +11,7 @@ Built in actions ready to support standard event processing.
 Ability to add your own python functions as actions, which can be set to run in the background and/or be set on a timer.  
 
 **Built in GUI-linked variables to play with**  
-![genericvariables](https://cloud.githubusercontent.com/assets/25043909/26412507/fda54fc2-4076-11e7-8be6-3afaf37c70b1.gif)
+![genericvariables](https://cloud.githubusercontent.com/assets/25043909/26412507/fda54fc2-4076-11e7-8be6-3afaf37c70b1.gif)  
 Modify the [hot variables](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables) in ways which suite your use case.
 
 **Highly customizable interface**  

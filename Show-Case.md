@@ -2,19 +2,13 @@
 ![staperpageupdate](https://cloud.githubusercontent.com/assets/25043909/26408545/1857565e-406c-11e7-8c20-2f33cf140fa8.gif)  
 Lazylyst makes use of the pyqtgraph library to increase the frames per second.
 
-
-
-
 **Standard event picking**  
 ![mappickupdates](https://cloud.githubusercontent.com/assets/25043909/26408553/1ca28e90-406c-11e7-946b-9cfa4faaf63e.gif)  
 Built in actions ready to support standard event processing.  
 
-
-
-
 **Custom functions**  
 ![actionexample](https://cloud.githubusercontent.com/assets/25043909/26410150/6fa8d6ae-4070-11e7-82fe-1f5560eadafc.gif)  
-Ability to add your own python actions, which can be set to run in the background and/or be set on a timer.
+Ability to add your own python functions as actions, which can be set to run in the background and/or be set on a timer.
 
 **Highly customizable**  
 ![coloringchanges](https://cloud.githubusercontent.com/assets/25043909/26410154/71e19082-4070-11e7-9413-b81224467fa9.gif)

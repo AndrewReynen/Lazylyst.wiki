@@ -8,7 +8,7 @@ Built in commands ready to support standard event processing.
 
 **Custom functions**  
 ![actionexample](https://cloud.githubusercontent.com/assets/25043909/26410150/6fa8d6ae-4070-11e7-82fe-1f5560eadafc.gif)  
-Ability to add your own python functions as [actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions), which can be set to run in the background and/or be set on a timer.  
+Ability to add your own python functions as [actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions), which can be set to run in the background and/or be set on a timer. Can see in this scenario that the GUI remains functional while a threaded action is processing.  
 
 **Built in GUI-linked variables to play with**  
 ![genericvariables](https://cloud.githubusercontent.com/assets/25043909/26412507/fda54fc2-4076-11e7-8be6-3afaf37c70b1.gif)  

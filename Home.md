@@ -51,7 +51,7 @@ Go to the [Anaconda](https://www.continuum.io/downloads) website and download it
 * conda install pyproj
 * conda install scandir  
 
-If one of the above commands fail due to "package missing in current yourOperatingSystemHere", try using the "anaconda search -t conda failedPackageName" command to find an appropriate repository to get it from.
+If one of the above commands fail due to "package missing in current yourOperatingSystemHere", try using the "anaconda search -t conda failedPackageName" command to find an appropriate repository to get the package from.
 
 ## Getting Started
 After all packages have been installed, you can go to the directory where Lazylyst is in a command prompt, activate the custom environment if you made one ("source activate newEnvironment"), and then enter "python Lazylyst.py". The first time starting Lazylyst will be a bit slower as it has to compile all of the scripts.  

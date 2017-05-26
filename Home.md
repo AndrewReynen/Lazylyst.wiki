@@ -45,9 +45,9 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 Go to the [Anaconda](https://www.continuum.io/downloads) website and download it for your operating system. Then open up the command prompt and enter the commands below.
 * conda create -n newEnvironment python=2.7.12
 * source activate newEnvironment (just "activate newEnvironment" on Windows)
+* conda install pyqtgraph=0.10.0
 * conda install pyqt=4.11.4
 * conda install --channel https://conda.anaconda.org/conda-forge obspy
-* conda install pyqtgraph=0.10.0
 * conda install pyproj
 * conda install scandir  
 

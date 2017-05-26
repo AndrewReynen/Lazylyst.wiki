@@ -12,7 +12,8 @@ I plan on actively maintaining this repository up until August of 2018, after wh
 **Contents**  
 * [Overview and Framework](#overview-and-framework)
 * [Required Packages](#required-packages)
-* [Installation](#installation)
+* [Installation](#suggested-installation-procedure)
+* [Getting Started](#getting-started)
 * [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window)
 * [Hot Variables](https://github.com/AndrewReynen/Lazylyst/wiki/Hot-Variables)
 * [Preferences](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences)  
@@ -37,20 +38,21 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 * PyQt 4.11.4
 * [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
 * [Obspy](https://github.com/obspy/obspy)  
-* scandir 1.4 (if using Python 2.7)
+* scandir 1.4+ (if using Python 2.7)
 * pyproj (using 1.9.5.1, other versions may work)
-* Scipy (used for an example of plotting a spectrogram)
 
-## Installation
-As Lazylyst is dependent on pyqtgraph, which is actively in development and subject to major changes - it is suggested to [create a custom environment with the required packages](#custom-environment). After all packages have been installed, you can go to the directory where Lazylyst in a command prompt, and enter "python Lazylyst.py" to begin.
-
-All of the files required the create a sample [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources) are located in the ExampleSource folder in Lazylyst's main directory.
-
-## Custom Environment
-[Anaconda](https://www.continuum.io/downloads) makes it simple to generate a custom environment. See their tutorial on the matter [here](https://docs.continuum.io/ae-notebooks/user/anaconda). The commands which I had used for creating an environment to test in Python 3.5:  
-* conda create -n py35 python=3.5
-* source activate py35
-* conda install --channel https://conda.anaconda.org/conda-forge pyqt
+## Suggested Installation Procedure
+Go to the [Anaconda](https://www.continuum.io/downloads) website and download it for your operating system. Then open up the command prompt and enter the commands below.
+* conda create -n newEnvironment python=2.7.12
+* source activate newEnvironment (just "activate newEnvironment" on Windows)
+* conda install pyqt=4.11.4
 * conda install --channel https://conda.anaconda.org/conda-forge obspy
-* conda install --channel https://conda.anaconda.org/cbetters pyqtgraph
+* conda install pyqtgraph=0.10.0
 * conda install pyproj
+* conda install scandir  
+If one of the above commands fail due to "package missing in current yourOperatingSystemHere", try using "anaconda search -t conda failedPackageName" command to find an appropriate repository to get it from.
+
+## Getting Started
+After all packages have been installed, you can go to the directory where Lazylyst is in a command prompt, activate the custom environment if you made one ("source activate newEnvironment"), and then enter "python Lazylyst.py". The first time starting Lazylyst will be a bit slower as it has to compile all of the scripts.  
+
+Press "P" when the GUI has opened up to add a source. All of the files required the create a sample [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources) are located in the ExampleSource folder in Lazylyst's main directory. From here you can play around with Lazylyst's capabilities. To scout through the built-in actions either press "O" to open the configuration dialog or go to the [action wiki page](https://github.com/AndrewReynen/Lazylyst/wiki/Actions).

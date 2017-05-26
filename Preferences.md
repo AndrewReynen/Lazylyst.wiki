@@ -31,7 +31,7 @@ which provides a list of all the currently defined pens, this includes their:
   New pens can be added using the insert button, and last selected pen can be removed using the delete button. The pen tagged default can not be removed. Note that no changes will be made to the GUI until this new window has been closed  
 * pickPen: Pick pen list, uses same interface as the custom pen. These are used only for the pick lines. The Tag value matches the same phase code used in the pick files  
 * basePen: Default widget pen list, uses similar interface as the custom pen. Used to alter the colors of widget backgrounds, archive data availability, etc. Note that not all parameters are used in all cases (ex. depth value for a background color) 
-* cursorStyle: Cursor icon to use while hovering over the trace and image widgets, either "arrow" or "cross"  
+* cursorStyle: Cursor icon to use while hovering over widgets which are plots, either "arrow" or "cross"  
 
 ## How to update a preference  
 Upon starting Lazylyst, a message in the standard out text display will notify you what key bind is currently being used to initiate the configuration dialog (default is "O"). Press this key. On the left side of the dialog all preferences will be listed. Be aware of the messages sent to the standard out (in the main window) when in any of the dialog windows.  

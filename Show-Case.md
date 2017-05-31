@@ -4,7 +4,7 @@ Lazylyst makes use of the [pyqtgraph](http://www.pyqtgraph.org/) library to incr
 
 **Standard event picking**  
 ![mappickupdates](https://cloud.githubusercontent.com/assets/25043909/26408553/1ca28e90-406c-11e7-946b-9cfa4faaf63e.gif)  
-Built in commands ready to support standard event processing. Watch [this video](https://www.youtube.com/watch?v=7ivo1M1O_bs) on youtube for a short explanation.  
+Built in commands ready to support standard event processing. Watch [this video](https://www.youtube.com/watch?v=7ivo1M1O_bs) on youtube for a short explanation on picking in Lazylyst.  
 
 **Custom functions**  
 ![actionexample](https://cloud.githubusercontent.com/assets/25043909/26410150/6fa8d6ae-4070-11e7-82fe-1f5560eadafc.gif)  

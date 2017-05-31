@@ -42,6 +42,8 @@ Currently trace data is loaded through use of any local mseed directory, the ini
 * pyproj (using 1.9.5.1, other versions may work)
 
 ## Suggested Installation Procedure
+If you would like to watch me install Lazylyst, click [here](https://www.youtube.com/watch?v=E7S1uytOPmQ) for a video on youtube.
+
 Go to the [Anaconda](https://www.continuum.io/downloads) website and download it for your operating system. Then open up the command prompt and enter the commands below.
 * conda create -n newEnvironment python=2.7.12
 * source activate newEnvironment (just "activate newEnvironment" on Windows)

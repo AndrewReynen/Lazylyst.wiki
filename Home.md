@@ -1,5 +1,5 @@
 # Welcome to the Lazylyst Wiki  
-(Alpha - Version 0.4.9)  
+(Alpha - Version 0.5.0)  
 Copyright Andrew.M.G.Reynen
 
 **Introduction**  
@@ -34,8 +34,7 @@ As each project typically has different trace data, station metadata, and or eve
 Currently trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again. Depending on future requests, archives which point to FDSN clients may be implemented.
 
 ## Required Packages
-* Python 2.7 or 3.5 (less testing has been done on Python 3.5)
-* PyQt 4.11.4
+* Python 2.7+ (less testing has been done in Python 3.5)
 * [pyqtgraph 0.10.0](https://github.com/pyqtgraph/pyqtgraph)
 * [Obspy](https://github.com/obspy/obspy)  
 * scandir 1.4+ (if using Python 2.7)
@@ -46,10 +45,11 @@ Go to the [Anaconda](https://www.continuum.io/downloads) website and download it
 * conda create -n newEnvironment python=2.7.12
 * source activate newEnvironment (just "activate newEnvironment" on Windows)
 * conda install pyqtgraph=0.10.0
-* conda install pyqt=4.11.4
 * conda install --channel https://conda.anaconda.org/conda-forge obspy
 * conda install pyproj
 * conda install scandir  
+Note: There is currently a library conflict if using Python 3 (2017 May 31), to fix run:
+* conda install 'libxslt=1.1.29'
 
 If one of the above commands fail due to "package missing in current yourOperatingSystemHere", try using the "anaconda search -t conda failedPackageName" command to find an appropriate repository to get the package from.
 

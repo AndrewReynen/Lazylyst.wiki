@@ -48,6 +48,7 @@ Go to the [Anaconda](https://www.continuum.io/downloads) website and download it
 * conda install --channel https://conda.anaconda.org/conda-forge obspy
 * conda install pyproj
 * conda install scandir  
+
 Note: There is currently a library conflict if using Python 3 (2017 May 31), to fix run:
 * conda install 'libxslt=1.1.29'
 

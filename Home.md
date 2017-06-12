@@ -47,6 +47,7 @@ Go to the [Anaconda](https://www.continuum.io/downloads) website and download it
 * conda create -n newEnvironment python=2.7.12
 * source activate newEnvironment (just "activate newEnvironment" on Windows)
 * conda install pyqtgraph=0.10.0
+* set PYTHONIOENCODING=UTF-8 (Windows only)
 * conda install --channel https://conda.anaconda.org/obspy obspy
 * conda install pyproj
 * conda install scandir  

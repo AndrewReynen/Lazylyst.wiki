@@ -82,6 +82,8 @@ In the case where a function will take a long period of time, active actions can
 
 Although it may be tempting to thread all active actions, it is strongly suggested to only apply this (sparingly) to actions which take a long time. Each computer has its limitations for how many threads it can maintain. Threading will not assist with the processing speed if the CPU is already maxed out.
 
+**Note** If the threaded action contains a qt dialog the application will exit. Any tips on how to fix this are welcome.
+
 ## New action requests
 You would like a new action? Cool! Make one. 
 

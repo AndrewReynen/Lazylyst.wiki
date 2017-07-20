@@ -73,6 +73,7 @@ Action properties include:
   * Active or Passive, use the radio buttons. Active actions enable the timer, interval, and key-bind trigger options. Passive actions enable the Before Trigger check box, as well as the Passive Triggers lists.
   * Inputs, the preferences and hot variables to be sent to the function (in the correct order, top to bottom). 
   * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom).   
+
 Double click on the available items to add to the selected list, similarly double click on the selected item to remove from the selected list. Click and drag to move the item within the selected list to change the ordering. 
 
 ## Sleeping actions

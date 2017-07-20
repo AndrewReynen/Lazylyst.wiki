@@ -35,7 +35,8 @@ For a complete description on each hot variable, its accepted data type, check, 
  * staFile: Station file path  
  * staXml: Obspy Inventory object, read from the staFile path. **NOTE** This variable is not copy protected, so can be edited in a plugin
  * staLoc: Stores projected station locations. Numpy array containing stationCode,X,Y,Z. See preference staProjStyle for list of projections.    
- * curMapSta: Last double clicked station on the map sta widget  
+ * curMapSta: Last double clicked station on the map widget  
+ * curMapPos: Last double clicked position on the map widget  
  * image: Dictionary containing information of the currently plotted image on the image widget. The dictionary contains the keys:  
     * data (required): 2-dimensional numpy array of all image pixel values (colored based off cmapPos and cmapRGBA)
     * t0 and tDelta (required): Leftmost side of the image (timestamp in seconds), and image pixel spacing along the time axis 

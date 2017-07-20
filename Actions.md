@@ -71,8 +71,9 @@ Action properties include:
   * Optionals, the key-word-arguments to be sent to the function. Currently only integers, floats, and strings are accepted. An example of the optionals would look like:
     intVariable=30,floatVariable=30.0,stringVariable=dog
   * Active or Passive, use the radio buttons. Active actions enable the timer, interval, and key-bind trigger options. Passive actions enable the Before Trigger check box, as well as the Passive Triggers lists.
-  * Inputs, the preferences and hot variables to be sent to the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.
-  * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom). Double click on the available inputs to add to the list. Click and drag to move the item within the list to change the ordering.  
+  * Inputs, the preferences and hot variables to be sent to the function (in the correct order, top to bottom). 
+  * Returns, the expected hot variables to be returned from the function (in the correct order, top to bottom). 
+Double click on the available items to add to the selected list, similarly double click on the selected item to remove from the selected list. Click and drag to move the item within the selected list to change the ordering. 
 
 ## Sleeping actions
 In some scenarios an action will want to be disabled temporarily. To do so, put it to sleep and wake it up again when required. Actions can be set to sleep or awoken by right clicking on the action in the configuration dialog, then click on the "Sleep" or "Awake" option in the pop-up. Any action which is sleeping will not respond to any of its trigger(s). Actions which are currently sleeping will display grey text in the configuration dialog.  

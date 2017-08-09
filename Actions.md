@@ -43,7 +43,7 @@ Default actions include (and not limited to):
   * PickFileCurDelete: Deleting the current pick file (hot variable curPickFile) for the pick file list (hot variable pickFiles)  
   * SimpleLocate: Automatic (passive) updates of the event location, map station coloring and trace background coloring - this occurs whenever the hot variable pickSet is updated. Note that the passive action requires some (extremely simplistic) velocity model information which relates to the current source (see [getVelDelay](https://github.com/AndrewReynen/Lazylyst/blob/master/lazylyst/Plugins/Locate.py))  
   * Sorting by...   
-    * StaSortAlph: station code  
+    * StaSortAlph: Network.Station.Location code 
     * StaSortPickTime: current pick modes time  
     * StaSortDist: distance to the current event  
     * StaSortResidual: time residual (largest values first)  

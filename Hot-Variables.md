@@ -11,7 +11,7 @@ Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-
 For a complete description on each hot variable, its accepted data type, check, etc. see [initHotVar](https://github.com/AndrewReynen/Lazylyst/blob/master/lazylyst/HotVariables.py).
  * stream: Contains raw trace data from archive for the current pick file  
  * pltSt: Contains trace data which is plotted. Defaults to a copy of stream  
- * staSort: Station codes present in the stream. Order of staSort defines trace data widget ordering  
+ * staSort: Network.Station.Location (ex. NX.STN01.01) codes present in the stream. Order of staSort defines trace data widget ordering  
  * curPage: Current page index  
  * timeRange: Time limits on the trace time widget  
  * yTraceRanges: y-limits on the trace data widgets. Numpy array with dimensions (staPerPage,2) where each row contains the lower and upper bounds of the currently plotted trace data widgets
@@ -30,12 +30,12 @@ For a complete description on each hot variable, its accepted data type, check, 
  * archDir: Archive directory path  
  * archFiles: Full path names contained within the archive directory (in same order as archFileTimes)  
  * archFileTimes: Earliest start time and latest end time contained in each of the archive files (in same order as archFiles)  
- * curTraceSta: Station code of the currently hovered over trace data widget  
+ * curTraceSta: Network.Station.Location code of the currently hovered over trace data widget  
  * curTracePos: Mouse position [X,Y] of the currently hovered over trace data widget  
  * staFile: Station file path  
  * staXml: Obspy Inventory object, read from the staFile path. **NOTE** This variable is not copy protected, so can be edited in a plugin
  * staLoc: Stores projected station locations. Numpy array containing stationCode,X,Y,Z. See preference staProjStyle for list of projections.    
- * curMapSta: Last double clicked station on the map widget  
+ * curMapSta: Last double clicked station (Network.Station.Location) on the map widget  
  * curMapPos: Last double clicked position on the map widget  
  * image: Dictionary containing information of the currently plotted image on the image widget. The dictionary contains the keys:  
     * data (required): 2-dimensional numpy array of all image pixel values (colored based off cmapPos and cmapRGBA)

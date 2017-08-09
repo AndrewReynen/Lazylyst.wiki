@@ -20,7 +20,7 @@ For a complete description on each hot variable, its accepted data type, check, 
  * pickFiles: File names contained within the pick directory (in same order as pickFileTimes)  
  * pickFileTimes: "Event" times of all pick files (in same order as pickFiles)
  * curPickFile: Filename of the pick file for which pick and trace data is currently loaded. Accepts only files which are already present in pickDir. To add new pick files update the hot variable pickFiles instead 
- * pickSet: Picks assigned to the current pick file. Numpy array containing stationCode,phaseType,timestamp(s)  
+ * pickSet: Picks assigned to the current pick file. Numpy array containing Network.Station.Location codes,phaseType,timestamp(s)  
  * pickMode: Current pick phase in use, determines what type of pick is placed when using the default action PickAdd  
  * tracePenAssign: Pen values (color, width, depth) which are assigned to traces data. Uses dictionary to assign channel codes to custom pens. The dictionary key is the pen tag, the value is a list of strings containing all station codes for that key. Allowed to use wild cards in the station code. Example: tracePenAssign['highlight']=['HHE','*Z']  
  * traceBgPenAssign: Colors which are assigned to trace data widget backgrounds. Uses dictionary to assign Network.Station.Location codes to custom pens. The dictionary key is the pen tag, the value is a list of strings containing all station codes for that key. Allowed to use wild cards in the station code. Example: traceBgPenAssign['highlight']=['NX.STN01.00','NX.STN02.00','NX.STN1*.00']  

@@ -39,7 +39,7 @@ Default actions include (and not limited to):
   * PickDelete: Remove the currently hovered over trace data widgets pick(s) of the current picking type (hot variable pickMode)  
   * PickSetDelete: Remove all picks within the current pick file
   * PickFileNext/PickFilePrev/PickFileSetToClick: Changing the current event  
-  * !NotAUserVisibleAction!: Adding a new event via the archive event widget (double click)  
+  * !NotAUserVisibleAction!: Adding a new event via the archive event or archive span widgets (double click)  
   * PickFileCurDelete: Deleting the current pick file (hot variable curPickFile) for the pick file list (hot variable pickFiles)  
   * SimpleLocate: Automatic (passive) updates of the event location, map station coloring and trace background coloring - this occurs whenever the hot variable pickSet is updated. Note that the passive action requires some (extremely simplistic) velocity model information which relates to the current source (see [getVelDelay](https://github.com/AndrewReynen/Lazylyst/blob/master/lazylyst/Plugins/Locate.py))  
   * Sorting by...   

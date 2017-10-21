@@ -38,6 +38,7 @@ Lazylyst's main window with some data loaded from the NX array.
   * Displays the data availability of the archive specified by the hot variable archDir
   * The span interacts with the archive list widget as well as the archive event widget, setting the time limits on what pick files and event lines are being shown
   * The background color, span color, and availability color can all be edited via preferences
+  * Double click to add a new empty "picks" file at the selected position
 
 **(6) Archive event widget**  
   * Displays all picks files event times as given in the archive list widget

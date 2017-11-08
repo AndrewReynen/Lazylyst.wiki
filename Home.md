@@ -1,4 +1,4 @@
-![penguinwelcome](https://user-images.githubusercontent.com/25043909/32577892-51a78be2-c4a9-11e7-80a4-9022b15f65d0.png)   
+![penguinwelcome 1](https://user-images.githubusercontent.com/25043909/32578022-b059b354-c4a9-11e7-9c9e-e4483f8d3e1b.png)   
 (Alpha - Version 0.6.0)  
 
 **Introduction**  

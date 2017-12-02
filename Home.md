@@ -30,7 +30,7 @@ Almost all variables which interact with the GUI are contained as either a [pref
 Great, so we have these variables built into Lazylyst which update specific visuals on the GUI, but a link is required to collect the wanted inputs, send to the function, and finally check and accept the returns. These links are referred to as [Actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions), and can be customized through the GUI. Actions have a trigger (a key-bind, or another action) which then calls the actions function and deals with the specified inputs/checks/returns.  
 
 As each project typically has different trace data, station metadata, and or events - a variable which saves and stores this information was created, called a [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources). 
-Currently trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again. Depending on future requests, archives which point to FDSN clients may be implemented.
+Currently trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again.  
 
 ## Required Packages
 * Python 2.7+ (less testing has been done in Python 3.5)

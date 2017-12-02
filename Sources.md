@@ -16,7 +16,7 @@ A station xml file providing all wanted station metadata to be used, xml content
 
 
 **Source Dictionary**
-Holds groups of dictionaries with custom values relating to the current source.  
+Holds set of dictionaries with custom values relating to the current source.  
 
 All of the files required the create a sample source are located in the ExampleSource folder in Lazylyst's main directory.
 

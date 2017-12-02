@@ -51,7 +51,7 @@ For a complete description on each hot variable, its accepted data type, check, 
  * afkTime: Time in seconds since the last button was pressed by user. 
 
 ## Skipping an update
-When writing functions, it may be of use to only update a portion of the returned hot variables. In order to do this, replace any number of the hot variables return values with the string "$pass". This will skip any checks or updates, thus saving times if the return value is exactly the same as it was prior to calling the action.
+When writing functions, it may be of use to only update a portion of the returned hot variables. In order to do this, replace any number of the hot variables return values with the string "$pass". This will skip any checks or updates, thus saving time if the return value is exactly the same as it was prior to calling the action.
 
 ## New hot variable requests  
 Create an issue with the label "enhancement", and describe what hot variable you would like. Time permitting of course. You will at least get a yes/no response. If the variable is not GUI sensitive, use the hot variable customDict to pass the wanted values between actions.

@@ -46,7 +46,8 @@ For a complete description on each hot variable, its accepted data type, check, 
     * cmapRGBA (optional): 2-dimensional numpy array of RGBA values (either 0-255, or 0.0-1.0)
     * **Example of cmapPos and cmapRGBA**: the values cmapPos=(0.0,5.0), cmapRGBA=((0,255,0,255),(0,0,255,255)) would indicate that all pixels with value 0 or below would be colored green, 5 or above would be blue, and values between would be colored a mixture of green and blue (linear gradient between positions)
  * mainPath: Directory which contains Lazylst  
- * customDict: Dictionary containing arbitrary variables. Useful for when passing information between actions when the variables are not captured by Lazylyst. Does not interact with GUI. **NOTE** This variable is not copy protected, so can be edited in a plugin  
+ * customDict: Dictionary containing arbitrary variables. Useful for when passing information between actions when the variables are not captured by Lazylyst. Does not interact the with GUI. **NOTE** This variable is not copy protected, so can be edited in a plugin  
+ * sourceDict: Dictionary containing values relating to the current source. Useful for storing source-specific values. Does not interact with the GUI. Along with editing this variable through plugins, also able to manually edit these values in the change source dialog.
  * afkTime: Time in seconds since the last button was pressed by user. 
 
 ## Skipping an update

@@ -8,7 +8,7 @@ Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-
  * [I would like to see this as a hot variable...](#new-hot-variable-requests)
 
 ## Descriptions of hot variables  
-For a complete description on each hot variable, its accepted data type, check, etc. see [initHotVar](https://github.com/AndrewReynen/Lazylyst/blob/master/lazylyst/HotVariables.py).
+For a complete description on each hot variable, its accepted data type, check, etc. see [initHotVar](https://github.com/AndrewReynen/Lazylyst/blob/master/lazylyst/HotVariables.py)
  * stream: Contains raw trace data from archive for the current pick file  
  * pltSt: Contains trace data which is plotted. Defaults to a copy of stream  
  * staSort: Network.Station.Location (ex. NX.STN01.01) codes present in the stream. Order of staSort defines trace data widget ordering  
@@ -27,7 +27,7 @@ For a complete description on each hot variable, its accepted data type, check, 
  * mapStaPenAssign: Colors which are assigned to stations. Uses dictionary to assign Network.Station.Location codes to custom pens. The dictionary key is the pen tag, the value is a list of strings containing all station codes for that key. Allowed to use wild cards in the station code. Example: mapStaPenAssign['highlight']=['NX.STN01.00','NX.STN02.00','NX.STN1*.00']  
  * mapCurEve: Numpy array containing event locations to be plotted in the foreground of the map widget, column order goes: ID,X,Y,Z,timestamp(s)  
  * mapPrevEve: Numpy array containing event locations to be plotted in the background of the map widget, column order goes: ID,X,Y,Z,timestamp(s)  
- * mapPolygon: Numpy array containing pairs X,Y relating to the vertices of the map polygon. This variable can be edited interactively within the map widget, or through use of actions. To manually add/remove the polygon, right click on the map widget. To add a vertice, left click on any side of a the polygon. To remove a vertice, right click on it  
+ * mapPolygon: Numpy array containing pairs X,Y relating to the vertices of the map polygon. This variable can be edited interactively within the map widget, or through use of actions. To manually add/remove the polygon, right click on the map widget. To add a vertice, left click on any side of a the polygon. To remove a vertice, right click on it. If wanting to find points inside/outside the polygon, try using [shapely](https://github.com/Toblerity/Shapely)  
  * archDir: Archive directory path  
  * archFiles: Full path names contained within the archive directory (in same order as archFileTimes)  
  * archFileTimes: Earliest start time and latest end time contained in each of the archive files (in same order as archFiles)  

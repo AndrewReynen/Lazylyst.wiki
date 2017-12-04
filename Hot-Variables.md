@@ -27,7 +27,7 @@ For a complete description on each hot variable, its accepted data type, check, 
  * mapStaPenAssign: Colors which are assigned to stations. Uses dictionary to assign Network.Station.Location codes to custom pens. The dictionary key is the pen tag, the value is a list of strings containing all station codes for that key. Allowed to use wild cards in the station code. Example: mapStaPenAssign['highlight']=['NX.STN01.00','NX.STN02.00','NX.STN1*.00']  
  * mapCurEve: Numpy array containing event locations to be plotted in the foreground of the map widget, column order goes: ID,X,Y,Z,timestamp(s)  
  * mapPrevEve: Numpy array containing event locations to be plotted in the background of the map widget, column order goes: ID,X,Y,Z,timestamp(s)  
- * mapPolygon: Numpy array containing pairs X,Y relating to the vertices of the map polygon. This variable can be edited interactively within the map widget. To manually add/remove the polygon, right click on the map widget. To add a vertice, left click on any side of a the polygon. To remove a vertice, right click on it  
+ * mapPolygon: Numpy array containing pairs X,Y relating to the vertices of the map polygon. This variable can be edited interactively within the map widget, or through use of actions. To manually add/remove the polygon, right click on the map widget. To add a vertice, left click on any side of a the polygon. To remove a vertice, right click on it  
  * archDir: Archive directory path  
  * archFiles: Full path names contained within the archive directory (in same order as archFileTimes)  
  * archFileTimes: Earliest start time and latest end time contained in each of the archive files (in same order as archFiles)  

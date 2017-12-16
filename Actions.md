@@ -30,6 +30,7 @@ Default actions include (and not limited to):
   * OpenOptions: Open up the configuration dialog   
   * ChangeSource: Open up the source dialog  
   * ReloadPlugins: Plugins which have had their functions edited after starting Lazylyst are forced to reload (defaults to keybind F5)  
+  * ReloadArchive: Checks for any changes in the MSEED archive. By default this is run in the background (threaded) and has the keybind F6. Do not set both optionals resetSearch and showBar to be True, as this will ask for a progress bar to be shown in a thread (will break things).
   * CloseLazylyst: Closing Lazylyst  
   * OpenLazylyst: Opening Lazylyst, is called after all GUI elements have been set up  
   * PageNext/PagePrev/GoToStaPage: Changing the page  

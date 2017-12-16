@@ -30,7 +30,7 @@ Almost all variables which interact with the GUI are contained as either a [pref
 Great, so we have these variables built into Lazylyst which update specific visuals on the GUI, but a link is required to collect the wanted inputs, send to the function, and finally check and accept the returns. These links are referred to as [Actions](https://github.com/AndrewReynen/Lazylyst/wiki/Actions), and can be customized through the GUI. Actions have a trigger (a key-bind, or another action) which then calls the actions function and deals with the specified inputs/checks/returns.  
 
 As each project typically has different trace data, station metadata, and or events - a variable which saves and stores this information was created, called a [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources). 
-Currently trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again.  
+Trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again.  
 
 ## Required Packages
 * Python 2.7+ (less testing has been done in Python 3.5)
@@ -60,4 +60,4 @@ If one of the above commands fail due to "package missing in current yourOperati
 ## Getting Started
 After all packages have been installed, you can go to the directory where Lazylyst is in a command prompt, activate the custom environment if you made one ("source activate newEnvironment"), and then enter "python Lazylyst.py". The first time starting Lazylyst will be a bit slower as it has to compile all of the scripts.  
 
-Press "P" when the GUI has opened up to add a [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources). All of the files required the create a sample source are located in the ExampleSource folder in Lazylyst's main directory. From here you can play around with Lazylyst's capabilities. To scout through the built-in actions either press "O" to open the configuration dialog or go to the [action wiki page](https://github.com/AndrewReynen/Lazylyst/wiki/Actions).
+Press "P" when the GUI has opened up to add a [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources). An example source is provided with the required files, which are located in the ExampleSource folder of Lazylyst's main directory. From here you can play around with Lazylyst's capabilities. To scout through the built-in actions either press "O" to open the configuration dialog or go to the [action wiki page](https://github.com/AndrewReynen/Lazylyst/wiki/Actions).

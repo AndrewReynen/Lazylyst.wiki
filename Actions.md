@@ -69,7 +69,7 @@ To edit an action go to the configuration dialog and double click on one of the 
 Action properties include:
   * Tag, the user visible name of the action
   * Name, the name of the function which the action calls
-  * Path, the path of the function relative to Lazylyst (this path must be in a subdirectory of Lazylyst's path)
+  * Path, the path of the script containing the function
   * Optionals, the key-word-arguments to be sent to the function. Currently only integers, floats, and strings are accepted. An example of the optionals would look like:
     intVariable=30,floatVariable=30.0,stringVariable=dog
   * Active or Passive, use the radio buttons. Active actions enable the timer, interval, and key-bind trigger options. Passive actions enable the Before Trigger check box, as well as the Passive Triggers lists.

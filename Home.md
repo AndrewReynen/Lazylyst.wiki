@@ -10,7 +10,6 @@ I plan on actively maintaining this repository up until August of 2018, after wh
 
 **Contents**  
 * [Overview and Framework](#overview-and-framework)
-* [Required Packages](#required-packages)
 * [Installation](#suggested-installation-procedure)
 * [Getting Started](#getting-started)
 * [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-Window)

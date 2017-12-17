@@ -31,15 +31,16 @@ Great, so we have these variables built into Lazylyst which update specific visu
 As each project typically has different trace data, station metadata, and or events - a variable which saves and stores this information was created, called a [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources). 
 Trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again.  
 
-## Suggested Installation Procedure
+## Suggested Installation Procedure  
+Go to the [Anaconda](https://www.continuum.io/downloads) website and download it for your operating system. Then open up the command prompt and enter the commands below. The first two commands create a custom environment for Lazylyst, allowing it to run without python library compatability issues.  
+```
+conda create -n newEnvironment python=3.6
+source activate newEnvironment (just "activate newEnvironment" on Windows)
+conda install -c andrewreynen lazylyst 
+```  
 
-Go to the [Anaconda](https://www.continuum.io/downloads) website and download it for your operating system. Then open up the command prompt and enter the commands below.
-* conda create -n newEnvironment python=3.6
-* source activate newEnvironment (just "activate newEnvironment" on Windows)
-* conda install -c andrewreynen lazylyst   
-
-## Getting Started
-After installing lazylyst, open a command prompt (with "newEnvironment" activated) and write "python". Followed by  
+## Getting Started  
+After installing lazylyst, open a command prompt (with "newEnvironment" activated if using a custom environment) and write "python". Followed by  
 ```
 from lazylyst.Lazylyst import runLazylyst
 runLazylyst()

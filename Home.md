@@ -36,6 +36,7 @@ Go to the [Anaconda](https://www.continuum.io/downloads) website and download it
 ```
 conda create -n newEnvironment python=3.6
 source activate newEnvironment (just "activate newEnvironment" on Windows)
+conda config --add channels conda-forge
 conda install -c andrewreynen lazylyst 
 ```  
 

@@ -15,7 +15,7 @@ Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-
   * oldest: Picks are removed in the order they have been plotted (top to bottom in the pickSet)  
   * closest: The closest picks to the new pick time are removed  
   * furthest:  The furthest picks to the new pick time are removed  
-* staProjStyle: The projection to be applied to all lat/long pairs when shown on the map widget. Assumes provided xml file uses lat/lon, and the elevation values are in meters asl.  
+* mapProj: The projection to be applied to all lat/long pairs when shown on the map widget. Assumes provided xml file uses lat/lon, and the elevation values are in meters asl.  
 ![mapproj](https://user-images.githubusercontent.com/25043909/34910920-9ac0b77e-f88c-11e7-822c-ca2c4583ff39.PNG)
   * Simple: Projections which are based off the current station locations
     * None: Stations locations remain untouched. Suggested for large regional and global networks

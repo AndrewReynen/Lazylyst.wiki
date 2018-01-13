@@ -25,8 +25,8 @@ For a complete description on each hot variable, its accepted data type, check, 
  * tracePenAssign: Pen values (color, width, depth) which are assigned to traces data. Uses dictionary to assign channel codes to custom pens. The dictionary key is the pen tag, the value is a list of strings containing all station codes for that key. Allowed to use wild cards in the station code. Example: tracePenAssign['highlight']=['HHE','*Z']  
  * traceBgPenAssign: Colors which are assigned to trace data widget backgrounds. Uses dictionary to assign Network.Station.Location codes to custom pens. The dictionary key is the pen tag, the value is a list of strings containing all station codes for that key. Allowed to use wild cards in the station code. Example: traceBgPenAssign['highlight']=['NX.STN01.00','NX.STN02.00','NX.STN1*.00']  
  * mapStaPenAssign: Colors which are assigned to stations. Uses dictionary to assign Network.Station.Location codes to custom pens. The dictionary key is the pen tag, the value is a list of strings containing all station codes for that key. Allowed to use wild cards in the station code. Example: mapStaPenAssign['highlight']=['NX.STN01.00','NX.STN02.00','NX.STN1*.00']  
- * mapCurEve: Numpy array containing event locations to be plotted in the foreground of the map widget, column order goes: ID,X,Y,Z,timestamp(s)  
- * mapPrevEve: Numpy array containing event locations to be plotted in the background of the map widget, column order goes: ID,X,Y,Z,timestamp(s)  
+ * mapCurEve: Numpy array containing event locations to be plotted in the foreground of the map widget, column order goes: ID,Lon,Lat,Elevation(m asl),timestamp(s)  
+ * mapPrevEve: Numpy array containing event locations to be plotted in the background of the map widget, column order goes: ID,Lon,Lat,Elevation(m asl),timestamp(s)  
  * mapPolygon: Numpy array containing pairs X,Y relating to the vertices of the map polygon. This variable can be edited interactively within the map widget, or through use of actions. To manually add/remove the polygon, right click on the map widget. To add a vertice, left click on any side of a the polygon. To remove a vertice, right click on it. If wanting to find points inside/outside the polygon, try using [shapely](https://github.com/Toblerity/Shapely)  
  * archDir: Archive directory path  
  * archFiles: Full path names contained within the archive directory (in same order as archFileTimes)  
@@ -35,7 +35,7 @@ For a complete description on each hot variable, its accepted data type, check, 
  * curTracePos: Mouse position [X,Y] of the currently hovered over trace data widget  
  * staFile: Station file path  
  * staXml: Obspy Inventory object, read from the staFile path. **NOTE** This variable is not copy protected, so can be edited in a plugin
- * staLoc: Stores projected station locations. Numpy array containing stationCode,X,Y,Z. See preference staProjStyle for list of projections.    
+ * staLoc: Stores projected station locations. Numpy array containing stationCode,Lon,Lat,Elevation (m asl)
  * curMapSta: Last double clicked station (Network.Station.Location) on the map widget  
  * curMapPos: Last double clicked position on the map widget  
  * image: Dictionary containing information of the currently plotted image on the image widget. The dictionary contains the keys:  

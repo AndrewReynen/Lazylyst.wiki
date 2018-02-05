@@ -23,7 +23,7 @@ Please see the [Main Window](https://github.com/AndrewReynen/Lazylyst/wiki/Main-
     * AEA Conic: Projects using Albers Equal Area (Conic). The central longitude and latitude of the provided stations gives the origin. Fractions 1/6 and 5/6 of the min/max latitude are used for the intersection latitudes. Suggested for regional studies where the stations span or cross UTM zones. Used by default
   * Custom: The projection you are looking for is likely contained [Here](http://spatialreference.org/ref/epsg/), which uses and EPSG code as reference
 * pythonPathAdditions: Extra paths to add to the python path. Will not add/remove paths that already exist during Lazylyst start up. Allows to import from custom directories  
-* staPerPage: How many stations (trace data widgets) are displayed per page. Integer values only, min=1, max=30.  
+* staPerPage: How many stations (trace data widgets) are displayed per page. Integer values only, min=1, max=30  
 * customPen: Custom pen list. Upon double clicking this preference, a new window to edit the custom pens will appear...  
 ![lazylystcustompendialog](https://cloud.githubusercontent.com/assets/25043909/22749289/c64a2a26-edfa-11e6-8f4c-80f981827d9d.png)  
 which provides a list of all the currently defined pens, this includes their:

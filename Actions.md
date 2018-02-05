@@ -60,10 +60,10 @@ To remove an action go to the configuration dialog click once on the desired act
 ## Adding actions
 To add an action go to the configuration dialog and press the "+" button over the associated list. Optionally you can hover over either the passive or active list and then hit the insert button. Actions can also be duplicated from existing actions by right clicking on the action in the configuration dialog, then click on the "Copy" option in the pop-up.  
 
-All functions pointed to by actions must be contained on the computers PATH variable. By default "yourInstallDirectory/Lazylyst/lazylst/" is added to the PATH variable. For example, if the path "/home/user/test/" is on the PATH variable any scripts within that folder can be imported. Additional scripts from sub-directories (ex. "/home/user/test/subDir1/") can be imported given that there is an "__init__.py" file in that sub-directory (ie. "/home/user/test/subDir1/__init__.py"). __init__.py can be left as an empty file. In this example a function "doSomething" located in "/home/user/test/subDir1/importMe.py" would be linked to an action like this:  
+All functions pointed to by actions must be contained in pythons path (by default the computers PATH variable). By default "yourInstallDirectory/Lazylyst/lazylst/" is added to the python path variable. For example, if the path "/home/user/test/" is on the PATH variable any scripts within that folder can be imported. Additional scripts from sub-directories (ex. "/home/user/test/subDir1/") can be imported given that there is an "__init__.py" file in that sub-directory (ie. "/home/user/test/subDir1/__init__.py"). __init__.py can be left as an empty file. In this example a function "doSomething" located in "/home/user/test/subDir1/importMe.py" would be linked to an action like this:  
 ![capture](https://user-images.githubusercontent.com/25043909/34074834-e233ff3e-e285-11e7-8d8b-a9cdbef445c2.PNG)  
 
-To import from a directory on the PATH variable, add the directory to the [preference](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences) pythonPathAdditions
+To add a directory to the python path, add it to the [preference](https://github.com/AndrewReynen/Lazylyst/wiki/Preferences) pythonPathAdditions
 
 ## Editing actions
 To edit an action go to the configuration dialog and double click on one of the present actions, its properties will appear. An example using the default passive action ToggleTracePen.  

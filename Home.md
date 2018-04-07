@@ -1,5 +1,5 @@
 ![penguinwelcome 1](https://user-images.githubusercontent.com/25043909/32578022-b059b354-c4a9-11e7-9c9e-e4483f8d3e1b.png)   
-(Alpha - Version 0.7.9)  
+(Alpha - Version 0.7.10)  
 
 **Introduction**  
 Lazylyst was created for review of time series, with a focus on seismic event review. It is intended to be extremely flexible with regards to work flow changes, and the addition of new modules or functions. Lazylyst lives in a world of plugins, where the functions are imported through the GUI which take in and return a set of variables ("Hot Variables") which then automatically updates the GUI. 

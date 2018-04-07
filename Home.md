@@ -36,7 +36,7 @@ Download the source code through git commands, or by clicking [here](https://git
 
 Create a python 2.7 or 3.5+ environment (more testing has been done on 2.7).
 
-Then install the following python modules:
+Install the following python modules:
 * obspy>=1.0.2
 * pyqtgraph==0.10.0
 * scandir>=1.4  (required if using python 2.7)
@@ -45,7 +45,7 @@ Then install the following python modules:
 * sip
 
 ## Getting Started  
-After downloading lazylyst and installing the necessary libraries. Go to the top level of the source code and run the following using your python interpreter:
+After downloading lazylyst and installing the necessary libraries, go to the top level of the source code and run the following using your python interpreter:
 ```
 from lazylyst.Lazylyst import runLazylyst
 runLazylyst()

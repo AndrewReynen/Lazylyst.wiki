@@ -32,19 +32,22 @@ As each project typically has different trace data, station metadata, and or eve
 Trace data is loaded through use of any local mseed directory, the initial archive loading may take while depending on the archive size and directory structure, future loading makes use of a cached file. If any archive file has been edited, added, or removed - these specific files will be checked again.  
 
 ## Suggested Installation Procedure  
-Go to the [Anaconda](https://www.continuum.io/downloads) website and download it for your operating system. Then open up the command prompt and enter the commands below. The first two commands create a custom environment for Lazylyst, allowing it to run without python library compatability issues.  
-```
-conda create -n newEnvironment python=3.6
-source activate newEnvironment (just "activate newEnvironment" on Windows)
-conda config --add channels conda-forge
-conda install -c andrewreynen lazylyst 
-```  
+Download the source code through git commands, or by clicking [here](https://github.com/AndrewReynen/Lazylyst/archive/master.zip) to get the zipped repository.
+
+Create a python 2.7 or 3.5+ environment (more testing has been done on 2.7).
+
+Then install the following python modules:
+* obspy>=1.0.2
+* pyqtgraph==0.10.0
+* scandir>=1.4  (required if using python 2.7)
+* pyproj>=1.9.5.1
+* future
+* sip
 
 ## Getting Started  
-After installing lazylyst, open a command prompt (with "newEnvironment" activated if using a custom environment) and write "python". Followed by  
+After downloading lazylyst and installing the necessary libraries. Go to the top level of the source code and run the following using your python interpreter:
 ```
 from lazylyst.Lazylyst import runLazylyst
 runLazylyst()
-```
-
+```  
 Press "P" when the GUI has opened up to add a [source](https://github.com/AndrewReynen/Lazylyst/wiki/Sources). An example source is provided with the required files, which are located in the ExampleSource folder of Lazylyst's main directory. From here you can play around with Lazylyst's capabilities. To scout through the built-in actions either press "O" to open the configuration dialog or go to the [action wiki page](https://github.com/AndrewReynen/Lazylyst/wiki/Actions).

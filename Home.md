@@ -1,12 +1,10 @@
 ![penguinwelcome 1](https://user-images.githubusercontent.com/25043909/32578022-b059b354-c4a9-11e7-9c9e-e4483f8d3e1b.png)   
-(Alpha - Version 0.7.10)  
+(Version 0.7.10)  
 
 **Introduction**  
 Lazylyst was created for review of time series, with a focus on seismic event review. It is intended to be extremely flexible with regards to work flow changes, and the addition of new modules or functions. Lazylyst lives in a world of plugins, where the functions are imported through the GUI which take in and return a set of variables ("Hot Variables") which then automatically updates the GUI. 
 
-Lazylyst is intended to promote the community to share plugins, as the capability of Lazylyst is highly dependent on the variety and complexity of the plugins which are created for it.
-
-I plan on actively maintaining this repository up until August of 2018, after which I will judge Lazylyst's usefulness again.
+Public Lazylyst development has halted. However, extensive use of this program in version 0.7.10 has shown it to be quite stable.
 
 **Contents**  
 * [Overview and Framework](#overview-and-framework)
